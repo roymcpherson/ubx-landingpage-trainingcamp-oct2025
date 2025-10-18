@@ -1,5 +1,6 @@
 import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/HeroSection";
+import VideoSection from "@/components/VideoSection";
 import WhatIsUBX from "@/components/WhatIsUBX";
 import TrainingCampOverview from "@/components/TrainingCampOverview";
 import ThreePillars from "@/components/ThreePillars";
@@ -21,6 +22,7 @@ export default function Home() {
     <div className="min-h-screen">
       <Navigation />
       <HeroSection />
+      <VideoSection />
       <WhatIsUBX />
       <TrainingCampOverview />
       <ThreePillars />
