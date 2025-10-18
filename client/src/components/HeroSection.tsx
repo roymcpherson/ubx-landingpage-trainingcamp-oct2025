@@ -36,11 +36,11 @@ export default function HeroSection() {
         <img
           src={heroTitle}
           alt="Training UBX Camp"
-          className="w-full max-w-2xl mx-auto mb-4 sm:mb-6 px-4"
+          className="w-full max-w-2xl mx-auto mb-6 sm:mb-8 px-4"
           data-testid="img-hero-title"
         />
 
-        <p className="text-lg xs:text-xl sm:text-2xl font-bold mb-3 sm:mb-4 text-background/95">
+        <p className="text-lg xs:text-xl sm:text-2xl font-bold mb-2 text-background/95">
           RETHINK IMPOSSIBLE
         </p>
 
