@@ -28,6 +28,14 @@ Preferred communication style: Simple, everyday language.
 
 **Component Structure**: Page is composed of discrete section components (Hero, VideoSection, WhatIsUBX, TrainingCampOverview, etc.) arranged in a single-page layout. Each section is self-contained with its own styling and content.
 
+**Responsive Design Implementation**: Comprehensive mobile-first responsive optimization across all sections:
+- Consistent section spacing pattern: py-12 sm:py-16 lg:py-20
+- Typography scaling: text-3xl sm:text-4xl lg:text-5xl for headings, with body text scaling from text-base to text-xl
+- Grid layouts: Mobile-first stacking with breakpoints at sm (640px) for 2 columns, lg (1024px) for 3 columns
+- Responsive padding and spacing: Tighter on mobile (p-3, gap-2) expanding on larger screens (p-4, gap-4)
+- Text overflow prevention: break-words and hyphens-auto classes for long text content in constrained spaces
+- Recent optimization (October 2025): Fixed text overflow in FightNightSection stat cards by implementing responsive text sizing and spacing
+
 ### Backend Architecture
 
 **Server Framework**: Express.js with TypeScript running in ESM mode.
@@ -63,7 +71,7 @@ Preferred communication style: Simple, everyday language.
 
 ### Third-Party Services
 
-**Calendly Integration**: Placeholder component exists (`CalendlyBooking.tsx`) for embedding booking widget. Not yet connected to actual Calendly account - displays integration instructions.
+**Calendly Integration**: Fully integrated live booking widget in `CalendlyBooking.tsx`. Widget loads asynchronously via external script (https://assets.calendly.com/assets/external/widget.js) and connects to UBX Southbank Calendly account (https://calendly.com/ubxsouthbank/new-meeting). Configured with brand green accent color (#6fcc40) and responsive design (320px minimum width, 700px height). Includes fallback contact information (phone: +61 450 092 135, email: southbank@ubxtraining.com.au).
 
 **YouTube Embed**: Video section embeds YouTube video (ID: 39Itz0BQ9OI) showcasing UBX workouts.
 
