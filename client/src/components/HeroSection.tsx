@@ -20,7 +20,7 @@ export default function HeroSection() {
   return (
     <section className="relative h-[90vh] min-h-[550px] sm:min-h-[600px] flex items-center justify-center overflow-hidden">
       <div
-        className="absolute inset-0 bg-cover bg-[85%_center] sm:bg-center"
+        className="absolute inset-0 bg-cover bg-[65%_center] sm:bg-center"
         style={{ backgroundImage: `url(${heroImage})` }}
       />
       <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/50 to-foreground/30" />
