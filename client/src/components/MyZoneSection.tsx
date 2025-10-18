@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Heart, Trophy, TrendingUp, Target } from "lucide-react";
-import myzoneImage from '@assets/image_1760772905634.png';
+import myzoneImage from '@assets/image_1760773404385.png';
 
 export default function MyZoneSection() {
   const benefits = [
@@ -62,7 +62,7 @@ export default function MyZoneSection() {
           <div className="order-1 lg:order-2">
             <img
               src={myzoneImage}
-              alt="Athlete wearing Myzone heart rate monitor"
+              alt="Myzone app interface showing home feed, live heart rate tracking, and social connections"
               className="rounded-2xl shadow-2xl w-full h-auto"
               data-testid="img-myzone"
             />
