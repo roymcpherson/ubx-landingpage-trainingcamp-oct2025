@@ -6,6 +6,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Trophy } from "lucide-react";
+import chevronIcon from '@assets/ubx_black_outline_chevron__1760761064810.png';
 
 export default function WeeklyFocus() {
   const weeks = [
@@ -101,7 +102,16 @@ export default function WeeklyFocus() {
               className="border border-card-border rounded-lg overflow-hidden"
               data-testid={`week-${week.week}`}
             >
-              <AccordionTrigger className="px-6 py-4 hover:no-underline hover:bg-muted/50">
+              <AccordionTrigger 
+                className="px-6 py-4 hover:no-underline hover:bg-muted/50"
+                customIcon={
+                  <img 
+                    src={chevronIcon} 
+                    alt="" 
+                    className="h-5 w-5 shrink-0 transition-transform duration-200"
+                  />
+                }
+              >
                 <div className="flex items-center gap-4 text-left">
                   <div className="flex-shrink-0">
                     <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
