@@ -19,14 +19,14 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="relative h-[90vh] min-h-[550px] sm:min-h-[600px] flex items-center justify-center overflow-hidden">
+    <section className="relative h-[90vh] min-h-[550px] sm:min-h-[600px] flex items-start sm:items-center justify-center overflow-hidden">
       <div
         className="absolute inset-0 bg-cover bg-[65%_center] sm:bg-center"
         style={{ backgroundImage: `url(${heroImage})` }}
       />
       <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/50 to-foreground/30" />
 
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center text-background py-4">
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center text-background pt-16 sm:pt-4 pb-4">
         <div className="inline-flex items-center gap-2 bg-background/10 text-background px-3 py-1.5 rounded-full mb-2 text-xs font-semibold border border-background/20 backdrop-blur-sm">
           <Calendar className="h-3 w-3" />
           <span className="hidden xs:inline">Starting October 27th, 2025</span>
