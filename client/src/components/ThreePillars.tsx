@@ -19,8 +19,8 @@ export default function ThreePillars() {
     {
       icon: Apple,
       title: "NUTRITION",
-      color: "text-chart-2",
-      bgColor: "bg-chart-2/10",
+      color: "text-success",
+      bgColor: "bg-success/10",
       points: [
         "Seasonal, balanced macro and micro-nutrient meal plan",
         "Average daily caloric intakes for Males and Females",

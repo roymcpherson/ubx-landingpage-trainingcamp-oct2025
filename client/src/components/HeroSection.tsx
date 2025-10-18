@@ -71,7 +71,7 @@ export default function HeroSection() {
             <div className="text-sm text-background/80 mt-1">6 Week Challenge</div>
           </div>
           <div>
-            <div className="text-3xl sm:text-4xl font-display font-black text-primary">FREE</div>
+            <div className="text-3xl sm:text-4xl font-display font-black text-success">FREE</div>
             <div className="text-sm text-background/80 mt-1">Train Until Oct 27</div>
           </div>
           <div>

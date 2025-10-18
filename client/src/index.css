@@ -68,6 +68,10 @@
 
   --destructive-foreground: 0 0% 100%;
 
+  --success: 99 60% 53%;
+
+  --success-foreground: 0 0% 100%;
+
   --input: 0 0% 70%;
   --ring: 0 85% 55%;
   --chart-1: 0 85% 45%;
@@ -120,6 +124,10 @@
   /* Fallback for older browsers */
   --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --success-border: hsl(var(--success));
+  --success-border: hsl(from hsl(var(--success)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
 .dark {
@@ -186,6 +194,10 @@
 
   --destructive-foreground: 0 0% 100%;
 
+  --success: 99 60% 53%;
+
+  --success-foreground: 0 0% 100%;
+
   --input: 0 0% 35%;
   --ring: 0 85% 55%;
   --chart-1: 0 85% 65%;
@@ -230,6 +242,10 @@
   /* Fallback for older browsers */
   --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --success-border: hsl(var(--success));
+  --success-border: hsl(from hsl(var(--success)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
 @layer base {
