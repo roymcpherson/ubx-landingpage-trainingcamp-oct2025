@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Menu } from "lucide-react";
 import { useState } from "react";
-import ubxLogo from '@assets/ubx_logo_vert_white_jpg_1760755235548.jpg';
+import ubxLogo from '@assets/ubx_logo_vert_white_png_1760757403616.png';
 
 export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
