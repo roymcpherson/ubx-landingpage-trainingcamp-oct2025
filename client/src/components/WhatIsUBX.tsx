@@ -1,6 +1,9 @@
 import { Card } from "@/components/ui/card";
-import { Clock, Users, Dumbbell, Target } from "lucide-react";
 import gymImage from '@assets/image_1760760774047.png';
+import boxingGlovesIcon from '@assets/generated_images/Boxing_gloves_line_icon_48ae972d.png';
+import clockIcon from '@assets/generated_images/Clock_time_icon_d1e1b0bc.png';
+import heartPulseIcon from '@assets/generated_images/Heart_with_pulse_icon_dc7498b5.png';
+import flexedArmIcon from '@assets/generated_images/Flexed_arm_strength_icon_801a0d2e.png';
 
 export default function WhatIsUBX() {
   const steps = [
@@ -8,25 +11,25 @@ export default function WhatIsUBX() {
       number: "1",
       title: "Arrive When You Want",
       description: "No class timetables. Start your workout when it suits you. Warm up and get ready for 12 x 3-minute rounds.",
-      icon: Clock,
+      iconSrc: boxingGlovesIcon,
     },
     {
       number: "2",
       title: "Choose Your Round",
       description: "Find your exercises on the Coaching Screen and get ready to move. Boxing or strength - you decide.",
-      icon: Target,
+      iconSrc: clockIcon,
     },
     {
       number: "3",
       title: "Get Moving",
       description: "Boxing rounds = bagwork or padwork. Strength rounds = function and form. Push your limits.",
-      icon: Dumbbell,
+      iconSrc: heartPulseIcon,
     },
     {
       number: "4",
       title: "Fist Bump, You're Done",
       description: "Complete all 12 rounds and enjoy that endorphin rush. You've earned it.",
-      icon: Users,
+      iconSrc: flexedArmIcon,
     },
   ];
 
@@ -56,8 +59,12 @@ export default function WhatIsUBX() {
             {steps.map((step, idx) => (
               <div key={step.number} className="flex gap-4" data-testid={`step-${step.number}`}>
                 <div className="flex-shrink-0">
-                  <div className="w-12 h-12 rounded-full bg-background flex items-center justify-center border-2 border-green-accent">
-                    <step.icon className="h-6 w-6 text-foreground" />
+                  <div className="w-12 h-12 rounded-full bg-background flex items-center justify-center border-2 border-green-accent p-2">
+                    <img 
+                      src={step.iconSrc} 
+                      alt="" 
+                      className="w-full h-full object-contain"
+                    />
                   </div>
                 </div>
                 <div>
