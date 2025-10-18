@@ -88,23 +88,6 @@ export default function TrainingPhases() {
             </Card>
           ))}
         </div>
-
-        <div className="mt-16 flex items-center justify-center gap-6 flex-wrap">
-          <div className="flex items-center gap-3">
-            <div className="w-16 h-1 bg-foreground rounded" />
-            <span className="text-sm font-semibold">Base</span>
-          </div>
-          <img src={chevronIcon} alt="" className="w-4 h-4 opacity-40" />
-          <div className="flex items-center gap-3">
-            <div className="w-16 h-1 bg-foreground rounded" />
-            <span className="text-sm font-semibold">Strength</span>
-          </div>
-          <img src={chevronIcon} alt="" className="w-4 h-4 opacity-40" />
-          <div className="flex items-center gap-3">
-            <div className="w-16 h-1 bg-foreground rounded" />
-            <span className="text-sm font-semibold">Power</span>
-          </div>
-        </div>
       </div>
     </section>
   );
