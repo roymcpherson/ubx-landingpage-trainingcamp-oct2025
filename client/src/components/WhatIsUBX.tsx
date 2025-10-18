@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Clock, Users, Dumbbell, Target } from "lucide-react";
-import gymImage from '@assets/generated_images/UBX_gym_interior_d364bfa5.png';
+import gymImage from '@assets/image_1760760774047.png';
 
 export default function WhatIsUBX() {
   const steps = [
