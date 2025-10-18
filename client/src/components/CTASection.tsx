@@ -19,27 +19,27 @@ export default function CTASection({
     }
   };
 
-  const bgClass = variant === "dark" 
-    ? "bg-foreground text-background" 
-    : variant === "light"
-    ? "bg-card text-foreground"
-    : "bg-primary/5 text-foreground";
+  const textClass = variant === "dark" 
+    ? "text-background" 
+    : "text-foreground";
 
-  const buttonBgClass = variant === "dark" ? "bg-green-accent text-green-accent-foreground hover:bg-green-accent/90" : "bg-green-accent text-green-accent-foreground hover:bg-green-accent/90";
+  const subtitleClass = variant === "dark"
+    ? "text-background/90"
+    : "text-muted-foreground";
 
   return (
-    <div className={`${bgClass} py-12 sm:py-16 text-center`}>
-      <div className="max-w-4xl mx-auto px-6">
-        <h3 className="text-3xl sm:text-4xl font-display font-black mb-4">
+    <div className="py-12 sm:py-16 text-center">
+      <div className="max-w-3xl mx-auto px-6">
+        <h3 className={`text-3xl sm:text-4xl font-display font-black mb-4 ${textClass}`}>
           {title}
         </h3>
-        <p className={`text-lg mb-8 ${variant === "dark" ? "text-background/90" : "text-muted-foreground"}`}>
+        <p className={`text-lg mb-8 ${subtitleClass}`}>
           {subtitle}
         </p>
         <Button
           size="lg"
           onClick={scrollToBooking}
-          className={`${buttonBgClass} px-8 py-6 text-lg font-bold group border-0`}
+          className="bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 px-8 py-6 text-lg font-bold group border-0"
           data-testid="button-book-trial-cta"
         >
           Book Your Free Trial
