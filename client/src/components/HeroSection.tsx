@@ -26,7 +26,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/50 to-foreground/30" />
 
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center text-background">
-        <div className="inline-flex items-center gap-2 bg-primary/90 text-primary-foreground px-4 py-2 rounded-full mb-6 text-sm font-semibold">
+        <div className="inline-flex items-center gap-2 bg-background/10 text-background px-4 py-2 rounded-full mb-6 text-sm font-semibold border border-background/20 backdrop-blur-sm">
           <Calendar className="h-4 w-4" />
           Starting October 27th, 2025
         </div>
@@ -67,7 +67,7 @@ export default function HeroSection() {
 
         <div className="mt-12 grid grid-cols-3 gap-8 max-w-2xl mx-auto">
           <div>
-            <div className="text-3xl sm:text-4xl font-display font-black text-primary">$299</div>
+            <div className="text-3xl sm:text-4xl font-display font-black text-background">$299</div>
             <div className="text-sm text-background/80 mt-1">6 Week Challenge</div>
           </div>
           <div>
@@ -75,7 +75,7 @@ export default function HeroSection() {
             <div className="text-sm text-background/80 mt-1">Train Until Oct 27</div>
           </div>
           <div>
-            <div className="text-3xl sm:text-4xl font-display font-black text-primary">$4K+</div>
+            <div className="text-3xl sm:text-4xl font-display font-black text-background">$4K+</div>
             <div className="text-sm text-background/80 mt-1">Bali Retreat Prize</div>
           </div>
         </div>

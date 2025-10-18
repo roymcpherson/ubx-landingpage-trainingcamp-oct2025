@@ -16,7 +16,7 @@ export default function FightNightSection() {
     <section className="py-20 bg-foreground text-background">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-12">
-          <div className="inline-flex items-center gap-2 bg-primary/90 text-primary-foreground px-4 py-2 rounded-full mb-4">
+          <div className="inline-flex items-center gap-2 bg-background/10 text-background px-4 py-2 rounded-full mb-4 border border-background/20">
             <PartyPopper className="h-4 w-4" />
             <span className="text-sm font-semibold">WEEK 7</span>
           </div>

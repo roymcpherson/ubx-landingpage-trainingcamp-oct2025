@@ -28,7 +28,7 @@ export default function PricingSection() {
     <section id="pricing" className="py-20 bg-foreground text-background">
       <div className="max-w-4xl mx-auto px-6">
         <div className="text-center mb-12">
-          <div className="inline-flex items-center gap-2 bg-primary/90 text-primary-foreground px-4 py-2 rounded-full mb-4">
+          <div className="inline-flex items-center gap-2 bg-background/10 text-background px-4 py-2 rounded-full mb-4 border border-background/20">
             <Star className="h-4 w-4 fill-current" />
             <span className="text-sm font-semibold">LIMITED TIME OFFER</span>
           </div>
