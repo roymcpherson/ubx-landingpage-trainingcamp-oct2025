@@ -6,7 +6,7 @@ export default function CalendlyBooking() {
     <section id="book-trial" className="py-20 bg-background">
       <div className="max-w-5xl mx-auto px-6">
         <div className="text-center mb-12">
-          <div className="inline-flex items-center gap-2 bg-primary/90 text-primary-foreground px-4 py-2 rounded-full mb-4">
+          <div className="inline-flex items-center gap-2 bg-green-accent text-green-accent-foreground px-4 py-2 rounded-full mb-4">
             <Calendar className="h-4 w-4" />
             <span className="text-sm font-semibold">BOOK NOW</span>
           </div>

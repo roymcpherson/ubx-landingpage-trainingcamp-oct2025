@@ -48,8 +48,8 @@ export default function PricingSection() {
             <p className="text-xl font-semibold text-muted-foreground">
               6 Week Challenge Membership
             </p>
-            <div className="mt-4 p-4 bg-primary/10 rounded-lg inline-block">
-              <p className="text-lg font-bold text-primary">
+            <div className="mt-4 p-4 bg-green-accent/10 rounded-lg inline-block border-l-4 border-green-accent">
+              <p className="text-lg font-bold text-green-accent">
                 Train For Free until the 27th of October!
               </p>
             </div>
@@ -73,7 +73,7 @@ export default function PricingSection() {
           <Button
             size="lg"
             onClick={scrollToBooking}
-            className="w-full bg-primary text-primary-foreground text-lg py-6 font-bold"
+            className="w-full bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 text-lg py-6 font-bold border-0"
             data-testid="button-get-started"
           >
             Get Started Today

@@ -120,11 +120,11 @@ export default function WeeklyFocus() {
                 <div className="space-y-4 pt-4">
                   {week.focuses.map((focus, i) => (
                     <Card key={i} className="p-4 bg-muted/30 border-0">
-                      <h4 className={`font-bold text-sm mb-3 ${focus.pillar === 'NUTRITION' ? 'text-success' : 'text-primary'}`}>{focus.pillar}</h4>
+                      <h4 className={`font-bold text-sm mb-3 ${focus.pillar === 'NUTRITION' ? 'text-green-accent' : 'text-foreground'}`}>{focus.pillar}</h4>
                       <ul className="space-y-2">
                         {focus.items.map((item, j) => (
                           <li key={j} className="flex items-start gap-2 text-sm">
-                            <span className={`mt-1.5 w-1 h-1 rounded-full ${focus.pillar === 'NUTRITION' ? 'bg-success' : 'bg-primary'} flex-shrink-0`} />
+                            <span className={`mt-1.5 w-1 h-1 rounded-full ${focus.pillar === 'NUTRITION' ? 'bg-green-accent' : 'bg-foreground'} flex-shrink-0`} />
                             <span className="text-muted-foreground">{item}</span>
                           </li>
                         ))}

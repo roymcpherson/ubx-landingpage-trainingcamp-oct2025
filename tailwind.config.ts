@@ -55,6 +55,10 @@ export default {
           foreground: "hsl(var(--success-foreground) / <alpha-value>)",
           border: "var(--success-border)",
         },
+        "green-accent": {
+          DEFAULT: "hsl(var(--green-accent) / <alpha-value>)",
+          foreground: "hsl(var(--green-accent-foreground) / <alpha-value>)",
+        },
         ring: "hsl(var(--ring) / <alpha-value>)",
         chart: {
           "1": "hsl(var(--chart-1) / <alpha-value>)",

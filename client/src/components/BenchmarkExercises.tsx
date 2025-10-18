@@ -26,7 +26,7 @@ export default function BenchmarkExercises() {
       goal: "Max Reps",
       details: "10 Depth Squats, 10 Hand Release Push Ups, 10 Atomic Sit Ups",
       image: medBallImage,
-      color: "bg-success",
+      color: "bg-green-accent",
     },
     {
       icon: Timer,

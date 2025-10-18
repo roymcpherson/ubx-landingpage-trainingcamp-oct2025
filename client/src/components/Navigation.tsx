@@ -62,7 +62,7 @@ export default function Navigation() {
             </button>
             <Button
               onClick={() => scrollToSection("book-trial")}
-              className="bg-primary text-primary-foreground"
+              className="bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 border-0"
               data-testid="button-book-trial-nav"
             >
               Book Free Trial
@@ -110,7 +110,7 @@ export default function Navigation() {
             </button>
             <Button
               onClick={() => scrollToSection("book-trial")}
-              className="w-full bg-primary text-primary-foreground"
+              className="w-full bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 border-0"
               data-testid="button-book-trial-mobile"
             >
               Book Free Trial

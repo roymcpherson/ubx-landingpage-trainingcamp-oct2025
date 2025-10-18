@@ -13,7 +13,7 @@ export default function ProgressTracking() {
       icon: TrendingUp,
       title: "Athletic Capacity",
       description: "Measure your fitness improvements through benchmark exercises in Week 1 and Week 6. See tangible improvements in endurance, strength, and power.",
-      color: "bg-success/10 text-success",
+      color: "bg-green-accent/10 text-green-accent",
     },
     {
       icon: Ruler,

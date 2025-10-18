@@ -70,9 +70,13 @@
 
   --destructive-foreground: 0 0% 100%;
 
-  --success: 0 0% 0%;
+  --success: 99 60% 53%;
 
   --success-foreground: 0 0% 100%;
+
+  --green-accent: 99 60% 53%;
+
+  --green-accent-foreground: 0 0% 100%;
 
   --input: 0 0% 70%;
   --ring: 0 0% 0%;
@@ -197,9 +201,13 @@
 
   --destructive-foreground: 0 0% 100%;
 
-  --success: 0 0% 0%;
+  --success: 99 60% 53%;
 
   --success-foreground: 0 0% 100%;
+
+  --green-accent: 99 60% 53%;
+
+  --green-accent-foreground: 0 0% 100%;
 
   --input: 0 0% 35%;
   --ring: 0 0% 100%;

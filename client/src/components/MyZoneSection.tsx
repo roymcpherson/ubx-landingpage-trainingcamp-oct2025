@@ -44,8 +44,8 @@ export default function MyZoneSection() {
               className="p-6 border-card-border text-center hover:shadow-lg transition-shadow"
               data-testid={`myzone-benefit-${index}`}
             >
-              <div className={`w-14 h-14 rounded-xl ${index % 2 === 1 ? 'bg-success/10' : 'bg-primary/10'} flex items-center justify-center mx-auto mb-4`}>
-                <benefit.icon className={`h-7 w-7 ${index % 2 === 1 ? 'text-success' : 'text-primary'}`} />
+              <div className={`w-14 h-14 rounded-xl ${index % 2 === 1 ? 'bg-green-accent/10' : 'bg-foreground/10'} flex items-center justify-center mx-auto mb-4`}>
+                <benefit.icon className={`h-7 w-7 ${index % 2 === 1 ? 'text-green-accent' : 'text-foreground'}`} />
               </div>
               <h3 className="text-lg font-bold mb-3">{benefit.title}</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">

@@ -47,7 +47,7 @@ export default function HeroSection() {
           <Button
             size="lg"
             onClick={scrollToBooking}
-            className="bg-primary text-primary-foreground px-8 py-6 text-lg font-bold group"
+            className="bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 px-8 py-6 text-lg font-bold group border-0"
             data-testid="button-book-trial-hero"
           >
             Book Your Free Trial
@@ -71,7 +71,7 @@ export default function HeroSection() {
             <div className="text-sm text-background/80 mt-1">6 Week Challenge</div>
           </div>
           <div>
-            <div className="text-3xl sm:text-4xl font-display font-black text-success">FREE</div>
+            <div className="text-3xl sm:text-4xl font-display font-black text-green-accent">FREE</div>
             <div className="text-sm text-background/80 mt-1">Train Until Oct 27</div>
           </div>
           <div>
