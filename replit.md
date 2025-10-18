@@ -1,0 +1,100 @@
+# UBX South Brisbane 6 Week Training Camp - Landing Page
+
+## Overview
+
+This is a marketing landing page for UBX South Brisbane's 6 Week Training Camp fitness challenge. The application promotes a coach-led, community-powered fitness program combining boxing and strength training, starting October 27th, 2025. The site is designed to convert visitors into trial bookings through compelling content, testimonials, and clear calls-to-action.
+
+## User Preferences
+
+Preferred communication style: Simple, everyday language.
+
+## System Architecture
+
+### Frontend Architecture
+
+**Framework**: React 18 with TypeScript using Vite as the build tool and development server.
+
+**Routing**: Wouter library for lightweight client-side routing. Currently implements a simple two-route structure (Home and NotFound pages).
+
+**UI Component Library**: Shadcn/ui (New York style variant) built on Radix UI primitives. Provides accessible, customizable components with consistent styling through Tailwind CSS.
+
+**State Management**: TanStack Query (React Query) v5 for server state management. Currently configured with conservative defaults (no auto-refetching, infinite stale time) suitable for a static marketing site.
+
+**Styling Approach**: 
+- Tailwind CSS with custom design tokens defined in CSS variables
+- Custom color palette based on fitness brand aesthetics (deep blacks, vibrant accent colors)
+- Typography system using Figtree font family
+- Design guidelines document (`design_guidelines.md`) establishes brand consistency inspired by premium fitness brands
+
+**Component Structure**: Page is composed of discrete section components (Hero, VideoSection, WhatIsUBX, TrainingCampOverview, etc.) arranged in a single-page layout. Each section is self-contained with its own styling and content.
+
+### Backend Architecture
+
+**Server Framework**: Express.js with TypeScript running in ESM mode.
+
+**Architecture Pattern**: Minimal RESTful API setup. Routes are registered in `server/routes.ts` but currently no endpoints are implemented - the application is purely frontend-focused at this stage.
+
+**Request Logging**: Custom middleware logs all API requests with timing information, though no API routes currently exist.
+
+**Development vs Production**: 
+- Development mode uses Vite middleware for HMR and dev tooling
+- Production mode serves static built files
+- Replit-specific plugins enabled only in development
+
+**Storage Layer**: Abstract storage interface defined (`IStorage`) with in-memory implementation (`MemStorage`). Includes basic user CRUD operations but not currently utilized. Designed to be swappable with database implementation.
+
+### Data Storage
+
+**Database Setup**: Drizzle ORM configured for PostgreSQL via Neon serverless driver.
+
+**Schema**: Minimal user table defined in `shared/schema.ts` with id, username, and password fields. Includes Zod validation schemas via drizzle-zod.
+
+**Migration Strategy**: Drizzle Kit configured to output migrations to `./migrations` directory with push command available (`npm run db:push`).
+
+**Current State**: Database schema defined but not actively used by the application. The landing page is content-focused and doesn't require database interactions at this stage.
+
+### Session Management
+
+**Library**: express-session with connect-pg-simple for PostgreSQL session storage (dependency present but not configured in code).
+
+**Current State**: Not implemented - no authentication or user sessions required for the marketing landing page.
+
+## External Dependencies
+
+### Third-Party Services
+
+**Calendly Integration**: Placeholder component exists (`CalendlyBooking.tsx`) for embedding booking widget. Not yet connected to actual Calendly account - displays integration instructions.
+
+**YouTube Embed**: Video section embeds YouTube video (ID: 39Itz0BQ9OI) showcasing UBX workouts.
+
+**Google Maps**: Location section includes link to Google Maps for gym address (38 Hope St, South Brisbane QLD 4101, Australia).
+
+**Social Media**: Links to Instagram and Facebook (URLs not yet specified in code).
+
+### Assets and Media
+
+**Image Storage**: Static images stored in `attached_assets` directory and imported directly into components. Includes:
+- UBX logo
+- Hero image
+- Gym photos
+- Training exercise images
+- Prize/Bali retreat images
+- Icon graphics
+
+**Font Loading**: Figtree font family loaded from Google Fonts CDN.
+
+### Development Tools
+
+**Replit Integrations**: 
+- `@replit/vite-plugin-runtime-error-modal` for error overlay
+- `@replit/vite-plugin-cartographer` for dev tooling
+- `@replit/vite-plugin-dev-banner` for development banner
+
+**Build Tools**:
+- Vite for frontend bundling and dev server
+- esbuild for server-side bundling
+- PostCSS with Tailwind CSS and Autoprefixer
+
+### Database Provider
+
+**Neon**: PostgreSQL database via `@neondatabase/serverless` driver for edge-compatible connections. Connection URL expected in `DATABASE_URL` environment variable.

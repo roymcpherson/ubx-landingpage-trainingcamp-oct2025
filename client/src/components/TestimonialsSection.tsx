@@ -1,5 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Star } from "lucide-react";
+import CTASection from "@/components/CTASection";
 import communityImage from '@assets/image_1760760425811.png';
 
 export default function TestimonialsSection() {
@@ -84,6 +85,11 @@ export default function TestimonialsSection() {
           </p>
           <p className="text-center text-muted-foreground mt-2">— Courtney Lane, 35kg transformation</p>
         </Card>
+
+        <CTASection 
+          title="Become Part of Our Community"
+          subtitle="Join hundreds of South Brisbane members who've transformed their lives with UBX."
+        />
       </div>
     </section>
   );

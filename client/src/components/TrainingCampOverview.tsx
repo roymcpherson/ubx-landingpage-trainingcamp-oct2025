@@ -1,5 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Check } from "lucide-react";
+import CTASection from "@/components/CTASection";
 
 export default function TrainingCampOverview() {
   const inclusions = [
@@ -79,6 +80,12 @@ export default function TrainingCampOverview() {
             </div>
           </Card>
         </div>
+
+        <CTASection 
+          variant="dark"
+          title="All This For Just $299"
+          subtitle="Start training FREE today and join the challenge when it kicks off October 27th."
+        />
       </div>
     </section>
   );

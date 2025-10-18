@@ -1,4 +1,5 @@
 import { Card } from "@/components/ui/card";
+import CTASection from "@/components/CTASection";
 import gymImage from '@assets/image_1760760774047.png';
 import boxingGlovesIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_46_19 PM_1760762803267.png';
 import clockIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_50_33 PM_1760763057602.png';
@@ -99,6 +100,11 @@ export default function WhatIsUBX() {
             </div>
           </div>
         </Card>
+
+        <CTASection 
+          title="Experience UBX For Yourself"
+          subtitle="Book a free trial and discover why boxing training works for everyone."
+        />
       </div>
     </section>
   );

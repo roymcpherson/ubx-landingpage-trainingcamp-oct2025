@@ -1,5 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Dumbbell, Apple, Brain } from "lucide-react";
+import CTASection from "@/components/CTASection";
 
 export default function ThreePillars() {
   const pillars = [
@@ -82,6 +83,11 @@ export default function ThreePillars() {
             </Card>
           ))}
         </div>
+
+        <CTASection 
+          title="Commit to Your Transformation"
+          subtitle="Training, Nutrition, and Mindset support all included in your 6 week journey."
+        />
       </div>
     </section>
   );
