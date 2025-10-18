@@ -1,7 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Trophy, Plane, Hotel, Utensils, Dumbbell } from "lucide-react";
-import baliImage from '@assets/generated_images/Bali_retreat_prize_26d9140b.png';
+import baliImage from '@assets/image_1760757267680.png';
 
 export default function PrizeSection() {
   const prizeIncludes = [
