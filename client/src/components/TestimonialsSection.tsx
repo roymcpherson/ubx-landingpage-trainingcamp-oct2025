@@ -52,7 +52,7 @@ export default function TestimonialsSection() {
           <img
             src={communityImage}
             alt="UBX Community Training Together"
-            className="w-full rounded-2xl shadow-2xl max-h-96 object-cover object-[center_20%]"
+            className="w-full rounded-2xl shadow-2xl max-h-96 object-cover object-[center_35%]"
             data-testid="img-community"
           />
         </div>
