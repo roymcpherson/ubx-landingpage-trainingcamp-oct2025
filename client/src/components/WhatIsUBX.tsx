@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import gymImage from '@assets/image_1760760774047.png';
-import boxingGlovesIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_42_29 PM_1760762567868.png';
+import boxingGlovesIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_46_19 PM_1760762803267.png';
 import clockIcon from '@assets/generated_images/Clock_time_icon_d1e1b0bc.png';
 import heartPulseIcon from '@assets/generated_images/Heart_with_pulse_icon_dc7498b5.png';
 import flexedArmIcon from '@assets/generated_images/Flexed_arm_strength_icon_801a0d2e.png';
