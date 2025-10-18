@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Calendar } from "lucide-react";
 import heroImage from '@assets/image_1760763852375.png';
-import heroTitle from '@assets/ChatGPT Image Oct 18, 2025, 06_23_29 PM_1760775827568.png';
+import heroTitle from '@assets/ChatGPT Image Oct 18, 2025, 05_59_23 PM_1760774383375.png';
 
 export default function HeroSection() {
   const scrollToBooking = () => {
@@ -26,7 +26,7 @@ export default function HeroSection() {
       />
       <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/50 to-foreground/30" />
 
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center text-background pt-16 sm:pt-12 pb-4">
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center text-background pt-16 sm:pt-4 pb-4">
         <div className="inline-flex items-center gap-2 bg-background/10 text-background px-3 py-1.5 rounded-full mb-2 text-xs font-semibold border border-background/20 backdrop-blur-sm">
           <Calendar className="h-3 w-3" />
           <span className="hidden xs:inline">Starting October 27th, 2025</span>
@@ -41,7 +41,7 @@ export default function HeroSection() {
         />
 
         <p className="text-sm xs:text-base sm:text-lg font-bold mb-2 text-background/95">
-          // RETHINK IMPOSSIBLE
+          RETHINK IMPOSSIBLE
         </p>
 
         <p className="text-xs xs:text-sm sm:text-base mb-3 sm:mb-4 max-w-2xl mx-auto text-background/90 leading-relaxed px-2">
