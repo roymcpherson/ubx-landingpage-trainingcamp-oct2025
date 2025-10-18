@@ -30,10 +30,10 @@ export default function Home() {
       <WeeklyFocus />
       <BenchmarkExercises />
       <ProgressTracking />
+      <MyZoneSection />
       <PricingSection />
       <TestimonialsSection />
       <PrizeSection />
-      <MyZoneSection />
       <FightNightSection />
       <CalendlyBooking />
       <LocationSection />
