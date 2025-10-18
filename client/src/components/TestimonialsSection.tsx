@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Star } from "lucide-react";
-import communityImage from '@assets/image_1760760285595.png';
+import communityImage from '@assets/image_1760760425811.png';
 
 export default function TestimonialsSection() {
   const testimonials = [
