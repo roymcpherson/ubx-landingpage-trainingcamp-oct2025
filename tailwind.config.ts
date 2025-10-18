@@ -87,8 +87,8 @@ export default {
         },
       },
       fontFamily: {
-        sans: ["Inter", "system-ui", "sans-serif"],
-        display: ["Montserrat", "Impact", "sans-serif"],
+        sans: ["Figtree", "Arial", "system-ui", "sans-serif"],
+        display: ["Figtree", "Arial", "Impact", "sans-serif"],
         serif: ["var(--font-serif)"],
         mono: ["var(--font-mono)"],
       },
