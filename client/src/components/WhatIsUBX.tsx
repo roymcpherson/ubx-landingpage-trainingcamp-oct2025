@@ -1,0 +1,98 @@
+import { Card } from "@/components/ui/card";
+import { Clock, Users, Dumbbell, Target } from "lucide-react";
+import gymImage from '@assets/generated_images/UBX_gym_interior_d364bfa5.png';
+
+export default function WhatIsUBX() {
+  const steps = [
+    {
+      number: "1",
+      title: "Arrive When You Want",
+      description: "No class timetables. Start your workout when it suits you. Warm up and get ready for 12 x 3-minute rounds.",
+      icon: Clock,
+    },
+    {
+      number: "2",
+      title: "Choose Your Round",
+      description: "Find your exercises on the Coaching Screen and get ready to move. Boxing or strength - you decide.",
+      icon: Target,
+    },
+    {
+      number: "3",
+      title: "Get Moving",
+      description: "Boxing rounds = bagwork or padwork. Strength rounds = function and form. Push your limits.",
+      icon: Dumbbell,
+    },
+    {
+      number: "4",
+      title: "Fist Bump, You're Done",
+      description: "Complete all 12 rounds and enjoy that endorphin rush. You've earned it.",
+      icon: Users,
+    },
+  ];
+
+  return (
+    <section id="what-is-ubx" className="py-20 bg-background">
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl sm:text-5xl font-display font-black mb-4">
+            BOXING IS FOR EVERYONE
+          </h2>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+            Welcome to UBX - where flexible training meets incredible results. No timetables, no stress, just you and your goals.
+          </p>
+        </div>
+
+        <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
+          <div>
+            <img
+              src={gymImage}
+              alt="UBX Training Facility"
+              className="rounded-xl shadow-2xl w-full"
+              data-testid="img-gym-interior"
+            />
+          </div>
+
+          <div className="space-y-8">
+            {steps.map((step) => (
+              <div key={step.number} className="flex gap-4" data-testid={`step-${step.number}`}>
+                <div className="flex-shrink-0">
+                  <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                    <step.icon className="h-6 w-6 text-primary" />
+                  </div>
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold mb-2">{step.title}</h3>
+                  <p className="text-muted-foreground leading-relaxed">{step.description}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <Card className="p-8 bg-card border-card-border">
+          <h3 className="text-2xl font-display font-bold mb-6 text-center">Why Boxing Works</h3>
+          <div className="grid md:grid-cols-3 gap-6">
+            <div className="text-center">
+              <div className="text-4xl font-display font-black text-primary mb-2">Full Body</div>
+              <p className="text-sm text-muted-foreground">
+                Engage every muscle group with dynamic movements that build strength and endurance
+              </p>
+            </div>
+            <div className="text-center">
+              <div className="text-4xl font-display font-black text-primary mb-2">High Impact</div>
+              <p className="text-sm text-muted-foreground">
+                Burn calories fast with intense cardio that keeps your heart rate elevated
+              </p>
+            </div>
+            <div className="text-center">
+              <div className="text-4xl font-display font-black text-primary mb-2">Mind & Body</div>
+              <p className="text-sm text-muted-foreground">
+                Release stress, boost confidence, and sharpen mental focus with every session
+              </p>
+            </div>
+          </div>
+        </Card>
+      </div>
+    </section>
+  );
+}

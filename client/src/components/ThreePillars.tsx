@@ -1,0 +1,94 @@
+import { Card } from "@/components/ui/card";
+import { Dumbbell, Apple, Brain } from "lucide-react";
+
+export default function ThreePillars() {
+  const pillars = [
+    {
+      icon: Dumbbell,
+      title: "TRAINING",
+      color: "text-primary",
+      bgColor: "bg-primary/10",
+      points: [
+        "Commit to at least 3 workouts a week",
+        "Complete Fitness Benchmarks in WK01 and beat them in WK06",
+        "Track your workouts via the app and Fight Card",
+        "Incorporate active recovery",
+        "Understanding our Training Phases",
+      ],
+    },
+    {
+      icon: Apple,
+      title: "NUTRITION",
+      color: "text-chart-2",
+      bgColor: "bg-chart-2/10",
+      points: [
+        "Seasonal, balanced macro and micro-nutrient meal plan",
+        "Average daily caloric intakes for Males and Females",
+        "Choose from standard, vegan or vegetarian meal plan",
+        "Weekly recipes and shopping lists",
+        "Sports nutritionist guidance",
+      ],
+    },
+    {
+      icon: Brain,
+      title: "MINDSET",
+      color: "text-chart-4",
+      bgColor: "bg-chart-4/10",
+      points: [
+        "Goal-Setting for short and long-term success",
+        "Meditation techniques",
+        "Mobility and flexibility focus",
+        "Recovery strategies",
+        "Journalling for self-reflection",
+        "Online Facebook Group community",
+      ],
+    },
+  ];
+
+  return (
+    <section className="py-20 bg-background">
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl sm:text-5xl font-display font-black mb-6">
+            OUR 3 PILLARS
+          </h2>
+          <div className="flex items-center justify-center gap-4 text-2xl sm:text-3xl font-display font-bold mb-6">
+            <span>TRAINING</span>
+            <span className="text-primary">+</span>
+            <span>NUTRITION</span>
+            <span className="text-primary">+</span>
+            <span>MINDSET</span>
+            <span className="text-primary">=</span>
+            <span className="text-primary">RESULTS</span>
+          </div>
+          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+            Your goal is to focus on these 3 key pillars. Our team is here to support you, guide you, keep you motivated and help you stay accountable.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-8">
+          {pillars.map((pillar, index) => (
+            <Card
+              key={index}
+              className="p-6 border-card-border hover:shadow-xl transition-shadow"
+              data-testid={`pillar-${pillar.title.toLowerCase()}`}
+            >
+              <div className={`w-16 h-16 rounded-xl ${pillar.bgColor} flex items-center justify-center mb-6`}>
+                <pillar.icon className={`h-8 w-8 ${pillar.color}`} />
+              </div>
+              <h3 className="text-2xl font-display font-bold mb-6">{pillar.title}</h3>
+              <ul className="space-y-3">
+                {pillar.points.map((point, i) => (
+                  <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground">
+                    <span className={`mt-1 w-1.5 h-1.5 rounded-full ${pillar.bgColor} flex-shrink-0`} />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

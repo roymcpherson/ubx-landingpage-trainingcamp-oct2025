@@ -1,0 +1,92 @@
+import { Card } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Check, Star } from "lucide-react";
+
+export default function PricingSection() {
+  const benefits = [
+    "Just $299 upfront for the 6 week Challenge",
+    "TRAIN FREE until camp starts on 27th October",
+    "2 x FREE body composition scans (valued at $50)",
+    "50% off Gloves & Wraps",
+    "50% off MyZone Heart Rate Monitor",
+    "FREE access to Meal Plans & Training Apps",
+    "UNLIMITED Coach Led sessions",
+    "New workout daily",
+    "Meet an amazing community of like-minded people",
+    "Support to reach your goals - shred fat, gain muscle, build skills, get fit and strong fast!",
+    "Great Prizes to be won in a variety of categories",
+  ];
+
+  const scrollToBooking = () => {
+    const element = document.getElementById("book-trial");
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
+  return (
+    <section id="pricing" className="py-20 bg-foreground text-background">
+      <div className="max-w-4xl mx-auto px-6">
+        <div className="text-center mb-12">
+          <div className="inline-flex items-center gap-2 bg-primary/90 text-primary-foreground px-4 py-2 rounded-full mb-4">
+            <Star className="h-4 w-4 fill-current" />
+            <span className="text-sm font-semibold">LIMITED TIME OFFER</span>
+          </div>
+          <h2 className="text-4xl sm:text-5xl font-display font-black mb-4">
+            6 WEEK CHALLENGE
+          </h2>
+          <p className="text-xl text-background/80">
+            Interested in a 6 week strategy for results?
+          </p>
+        </div>
+
+        <Card className="p-8 md:p-12 bg-background text-foreground border-4 border-primary/20">
+          <div className="text-center mb-8">
+            <div className="text-6xl font-display font-black text-primary mb-2">
+              $299
+            </div>
+            <p className="text-xl font-semibold text-muted-foreground">
+              6 Week Challenge Membership
+            </p>
+            <div className="mt-4 p-4 bg-primary/10 rounded-lg inline-block">
+              <p className="text-lg font-bold text-primary">
+                Train For Free until the 27th of October!
+              </p>
+            </div>
+          </div>
+
+          <div className="space-y-3 mb-8">
+            {benefits.map((benefit, index) => (
+              <div
+                key={index}
+                className="flex items-start gap-3"
+                data-testid={`benefit-${index}`}
+              >
+                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center mt-0.5">
+                  <Check className="h-4 w-4 text-primary" />
+                </div>
+                <span className="leading-relaxed">{benefit}</span>
+              </div>
+            ))}
+          </div>
+
+          <Button
+            size="lg"
+            onClick={scrollToBooking}
+            className="w-full bg-primary text-primary-foreground text-lg py-6 font-bold"
+            data-testid="button-get-started"
+          >
+            Get Started Today
+          </Button>
+
+          <div className="mt-6 pt-6 border-t border-border space-y-2 text-sm text-muted-foreground">
+            <p>Rolls into $58 per week unlimited membership, billed weekly.</p>
+            <p>28 days notice to cancel</p>
+            <p>Extended Access available for $5 per week extra = 4am - 10pm 7 days</p>
+            <p className="font-semibold">*Open to anyone who has not been a member in 2025!</p>
+          </div>
+        </Card>
+      </div>
+    </section>
+  );
+}
