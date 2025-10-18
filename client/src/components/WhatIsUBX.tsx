@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import gymImage from '@assets/image_1760760774047.png';
-import boxingGlovesIcon from '@assets/Hanging Boxing Gloves Icon_1760762229367.png';
+import boxingGlovesIcon from '@assets/generated_images/Hanging_boxing_gloves_transparent_icon_739e1546.png';
 import clockIcon from '@assets/generated_images/Clock_time_icon_d1e1b0bc.png';
 import heartPulseIcon from '@assets/generated_images/Heart_with_pulse_icon_dc7498b5.png';
 import flexedArmIcon from '@assets/generated_images/Flexed_arm_strength_icon_801a0d2e.png';
@@ -59,7 +59,7 @@ export default function WhatIsUBX() {
             {steps.map((step, idx) => (
               <div key={step.number} className="flex gap-4" data-testid={`step-${step.number}`}>
                 <div className="flex-shrink-0">
-                  <div className="w-12 h-12 rounded-full bg-background flex items-center justify-center border-2 border-green-accent p-2">
+                  <div className="w-12 h-12 rounded-full bg-background flex items-center justify-center border-2 border-green-accent p-1.5">
                     <img 
                       src={step.iconSrc} 
                       alt="" 
