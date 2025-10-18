@@ -32,31 +32,53 @@ export default function TrainingCampOverview() {
           </p>
         </div>
 
-        <Card className="p-8 md:p-12 bg-background text-foreground max-w-5xl mx-auto">
-          <h3 className="text-3xl font-display font-bold mb-8 text-center">
-            What's Included
-          </h3>
-          <div className="grid md:grid-cols-2 gap-4">
-            {inclusions.map((item, index) => (
-              <div
-                key={index}
-                className="flex items-start gap-3"
-                data-testid={`inclusion-${index}`}
-              >
-                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center mt-0.5">
-                  <Check className="h-4 w-4 text-primary" />
+        <div className="grid lg:grid-cols-[1fr,300px] gap-8 max-w-6xl mx-auto items-start">
+          <Card className="p-8 md:p-12 bg-background text-foreground">
+            <h3 className="text-3xl font-display font-bold mb-8 text-center">
+              What's Included
+            </h3>
+            <div className="grid md:grid-cols-2 gap-4">
+              {inclusions.map((item, index) => (
+                <div
+                  key={index}
+                  className="flex items-start gap-3"
+                  data-testid={`inclusion-${index}`}
+                >
+                  <div className="flex-shrink-0 w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center mt-0.5">
+                    <Check className="h-4 w-4 text-primary" />
+                  </div>
+                  <span className="text-foreground leading-relaxed">{item}</span>
                 </div>
-                <span className="text-foreground leading-relaxed">{item}</span>
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
 
-          <div className="mt-12 p-6 bg-primary/5 rounded-lg border-l-4 border-primary">
-            <p className="text-lg font-semibold text-center">
-              During the challenge, members get access to a world-class boxing and strength training program, nutrition guidance and full community support. All designed to maximize enjoyment and results.
-            </p>
-          </div>
-        </Card>
+            <div className="mt-12 p-6 bg-primary/5 rounded-lg border-l-4 border-primary">
+              <p className="text-lg font-semibold text-center">
+                During the challenge, members get access to a world-class boxing and strength training program, nutrition guidance and full community support. All designed to maximize enjoyment and results.
+              </p>
+            </div>
+          </Card>
+
+          <Card className="overflow-hidden border-card-border bg-background lg:sticky lg:top-24">
+            <div className="relative w-full" style={{ paddingBottom: '177.92%' }}>
+              <iframe
+                className="absolute top-0 left-0 w-full h-full"
+                src="https://www.youtube.com/embed/knxkf9qj_vg"
+                title="UBX Co-Founder and Head of Boxing, Danny Green, breaks down what Training Camp is all about."
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+                data-testid="video-training-camp-short"
+              />
+            </div>
+            <div className="p-4 bg-background text-center">
+              <p className="text-sm text-muted-foreground font-semibold">
+                Danny Green explains Training Camp
+              </p>
+            </div>
+          </Card>
+        </div>
       </div>
     </section>
   );
