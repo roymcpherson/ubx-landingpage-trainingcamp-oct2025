@@ -6,8 +6,6 @@ export default function ThreePillars() {
     {
       icon: Dumbbell,
       title: "TRAINING",
-      color: "text-primary",
-      bgColor: "bg-primary/10",
       points: [
         "Commit to at least 3 workouts a week",
         "Complete Fitness Benchmarks in WK01 and beat them in WK06",
@@ -19,8 +17,6 @@ export default function ThreePillars() {
     {
       icon: Apple,
       title: "NUTRITION",
-      color: "text-green-accent",
-      bgColor: "bg-green-accent/10",
       points: [
         "Seasonal, balanced macro and micro-nutrient meal plan",
         "Average daily caloric intakes for Males and Females",
@@ -32,8 +28,6 @@ export default function ThreePillars() {
     {
       icon: Brain,
       title: "MINDSET",
-      color: "text-chart-4",
-      bgColor: "bg-chart-4/10",
       points: [
         "Goal-Setting for short and long-term success",
         "Meditation techniques",
@@ -73,14 +67,14 @@ export default function ThreePillars() {
               className="p-6 border-card-border hover:shadow-xl transition-shadow"
               data-testid={`pillar-${pillar.title.toLowerCase()}`}
             >
-              <div className={`w-16 h-16 rounded-xl ${pillar.bgColor} flex items-center justify-center mb-6`}>
-                <pillar.icon className={`h-8 w-8 ${pillar.color}`} />
+              <div className="w-16 h-16 rounded-xl bg-background flex items-center justify-center mb-6 border-2 border-green-accent">
+                <pillar.icon className="h-8 w-8 text-foreground" />
               </div>
               <h3 className="text-2xl font-display font-bold mb-6">{pillar.title}</h3>
               <ul className="space-y-3">
                 {pillar.points.map((point, i) => (
                   <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground">
-                    <span className={`mt-1 w-1.5 h-1.5 rounded-full ${pillar.bgColor} flex-shrink-0`} />
+                    <span className="mt-1 w-1.5 h-1.5 rounded-full bg-green-accent flex-shrink-0" />
                     <span>{point}</span>
                   </li>
                 ))}
