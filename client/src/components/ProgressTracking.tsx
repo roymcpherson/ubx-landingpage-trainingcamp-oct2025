@@ -7,19 +7,19 @@ export default function ProgressTracking() {
       icon: Scale,
       title: "Body Composition",
       description: "Track overall weight, muscle mass, and body fat percentage through professional body composition scans at the start and end of camp.",
-      color: "bg-chart-1/10 text-chart-1",
+      color: "bg-background border-2 border-green-accent text-foreground",
     },
     {
       icon: TrendingUp,
       title: "Athletic Capacity",
       description: "Measure your fitness improvements through benchmark exercises in Week 1 and Week 6. See tangible improvements in endurance, strength, and power.",
-      color: "bg-green-accent/10 text-green-accent",
+      color: "bg-background border-2 border-green-accent text-foreground",
     },
     {
       icon: Ruler,
       title: "Physical Evidence",
       description: "Notice how your clothes fit, your energy levels throughout the day, and your overall confidence. These real-world changes matter just as much as the numbers.",
-      color: "bg-chart-4/10 text-chart-4",
+      color: "bg-background border-2 border-green-accent text-foreground",
     },
   ];
 

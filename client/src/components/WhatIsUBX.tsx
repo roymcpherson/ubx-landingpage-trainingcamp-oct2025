@@ -56,8 +56,8 @@ export default function WhatIsUBX() {
             {steps.map((step, idx) => (
               <div key={step.number} className="flex gap-4" data-testid={`step-${step.number}`}>
                 <div className="flex-shrink-0">
-                  <div className={`w-12 h-12 rounded-full ${idx % 2 === 0 ? 'bg-green-accent/10' : 'bg-foreground/10'} flex items-center justify-center border-2 ${idx % 2 === 0 ? 'border-green-accent/30' : 'border-foreground/30'}`}>
-                    <step.icon className={`h-6 w-6 ${idx % 2 === 0 ? 'text-green-accent' : 'text-foreground'}`} />
+                  <div className="w-12 h-12 rounded-full bg-background flex items-center justify-center border-2 border-green-accent">
+                    <step.icon className="h-6 w-6 text-foreground" />
                   </div>
                 </div>
                 <div>

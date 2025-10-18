@@ -44,8 +44,8 @@ export default function TrainingCampOverview() {
                   className="flex items-start gap-3"
                   data-testid={`inclusion-${index}`}
                 >
-                  <div className={`flex-shrink-0 w-6 h-6 rounded-full ${index % 3 === 0 ? 'bg-green-accent/10' : 'bg-foreground/10'} flex items-center justify-center mt-0.5`}>
-                    <Check className={`h-4 w-4 ${index % 3 === 0 ? 'text-green-accent' : 'text-foreground'}`} />
+                  <div className="flex-shrink-0 w-6 h-6 rounded-full bg-background flex items-center justify-center mt-0.5 border-2 border-green-accent">
+                    <Check className="h-4 w-4 text-foreground" />
                   </div>
                   <span className="text-foreground leading-relaxed">{item}</span>
                 </div>
