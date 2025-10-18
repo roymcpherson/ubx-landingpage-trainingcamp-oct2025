@@ -83,13 +83,13 @@ export default function WeeklyFocus() {
   ];
 
   return (
-    <section className="py-20 bg-background">
-      <div className="max-w-5xl mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-display font-black mb-4">
+    <section className="py-12 sm:py-16 lg:py-20 bg-background">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="text-center mb-10 sm:mb-12 lg:mb-16">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2">
             YOUR WEEKLY JOURNEY
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto px-4">
             Each week gives you a focus across each pillar to help you gradually adapt for sustainable, long-term change.
           </p>
         </div>

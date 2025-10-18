@@ -27,7 +27,7 @@ export default function TrainingPhases() {
   ];
 
   return (
-    <section className="py-20 bg-muted/30 relative overflow-hidden">
+    <section className="py-12 sm:py-16 lg:py-20 bg-muted/30 relative overflow-hidden">
       <div className="absolute top-20 left-0 opacity-5">
         <img src={chevronIcon} alt="" className="w-32 h-32" />
       </div>
@@ -35,21 +35,21 @@ export default function TrainingPhases() {
         <img src={chevronIcon} alt="" className="w-32 h-32" />
       </div>
       
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-display font-black mb-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+        <div className="text-center mb-10 sm:mb-12 lg:mb-16">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2">
             TRAINING PHASES
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto px-4">
             Your 6-week journey is scientifically designed to progress through three distinct phases, each building on the last.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {phases.map((phase, index) => (
             <Card
               key={index}
-              className="p-8 border-card-border bg-background shadow-lg hover:shadow-xl transition-shadow"
+              className="p-6 sm:p-8 border-card-border bg-background shadow-lg hover:shadow-xl transition-shadow"
               data-testid={`phase-${index + 1}`}
             >
               <div className="mb-6">
