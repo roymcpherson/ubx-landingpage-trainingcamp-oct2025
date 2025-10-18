@@ -6,7 +6,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Trophy } from "lucide-react";
-import chevronIcon from '@assets/ubx_black_outline_chevron__1760761064810.png';
+import chevronIcon from '@assets/ubx_black_chevron_1760761178070.png';
 
 export default function WeeklyFocus() {
   const weeks = [
