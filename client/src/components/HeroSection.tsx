@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Calendar } from "lucide-react";
 import heroImage from '@assets/image_1760763852375.png';
+import heroTitle from '@assets/ChatGPT Image Oct 18, 2025, 05_55_16 PM_1760774231785.png';
 
 export default function HeroSection() {
   const scrollToBooking = () => {
@@ -32,9 +33,12 @@ export default function HeroSection() {
           <span className="xs:hidden">Oct 27, 2025</span>
         </div>
 
-        <h1 className="text-4xl xs:text-5xl sm:text-6xl lg:text-7xl font-display font-black leading-tight mb-4 sm:mb-6">
-          6 WEEK<br />TRAINING CAMP
-        </h1>
+        <img
+          src={heroTitle}
+          alt="Training UBX Camp"
+          className="w-full max-w-2xl mx-auto mb-4 sm:mb-6 px-4"
+          data-testid="img-hero-title"
+        />
 
         <p className="text-lg xs:text-xl sm:text-2xl font-bold mb-3 sm:mb-4 text-background/95">
           RETHINK IMPOSSIBLE
