@@ -20,7 +20,7 @@ export default function CalendlyBooking() {
 
         <Card className="p-8 border-card-border">
           <div className="bg-muted/30 rounded-lg p-12 text-center">
-            <Calendar className="h-16 w-16 mx-auto mb-4 text-primary" />
+            <Calendar className="h-16 w-16 mx-auto mb-4 text-green-accent" />
             <h3 className="text-2xl font-display font-bold mb-2">Calendly Booking Widget</h3>
             <p className="text-muted-foreground mb-4">
               Integration placeholder - Connect your Calendly account to enable live booking
@@ -34,8 +34,8 @@ export default function CalendlyBooking() {
         </Card>
 
         <div className="mt-8 text-center text-sm text-muted-foreground">
-          <p>Can't find a suitable time? Call us at <a href="tel:+61450092135" className="text-primary hover:underline">+61 450 092 135</a></p>
-          <p>or email <a href="mailto:southbank@ubxtraining.com.au" className="text-primary hover:underline">southbank@ubxtraining.com.au</a></p>
+          <p>Can't find a suitable time? Call us at <a href="tel:+61450092135" className="text-green-accent hover:underline">+61 450 092 135</a></p>
+          <p>or email <a href="mailto:southbank@ubxtraining.com.au" className="text-green-accent hover:underline">southbank@ubxtraining.com.au</a></p>
         </div>
       </div>
     </section>

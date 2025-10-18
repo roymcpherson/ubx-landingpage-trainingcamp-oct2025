@@ -42,7 +42,7 @@ export default function PrizeSection() {
         <div className="max-w-4xl mx-auto">
           <Card className="p-8 md:p-12 border-card-border">
             <div className="flex items-center gap-3 mb-8">
-              <Trophy className="h-10 w-10 text-primary" />
+              <Trophy className="h-10 w-10 text-green-accent" />
               <div>
                 <h3 className="text-3xl font-display font-bold">The Prize Includes</h3>
                 <p className="text-sm text-muted-foreground">Retreat Date: March 28 - April 3, 2026</p>
@@ -56,14 +56,14 @@ export default function PrizeSection() {
                   className="flex items-start gap-3"
                   data-testid={`prize-item-${index}`}
                 >
-                  <item.icon className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                  <item.icon className="h-5 w-5 text-green-accent flex-shrink-0 mt-0.5" />
                   <span className="text-sm">{item.text}</span>
                 </div>
               ))}
             </div>
 
-            <div className="p-6 bg-primary/10 rounded-lg border-l-4 border-primary">
-              <p className="text-2xl font-display font-bold text-primary mb-2">
+            <div className="p-6 bg-green-accent/10 rounded-lg border-l-4 border-green-accent">
+              <p className="text-2xl font-display font-bold text-green-accent mb-2">
                 Valued at over $4000 AUD per winner
               </p>
               <p className="text-sm text-muted-foreground">

@@ -62,8 +62,8 @@ export default function PricingSection() {
                 className="flex items-start gap-3"
                 data-testid={`benefit-${index}`}
               >
-                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center mt-0.5">
-                  <Check className="h-4 w-4 text-primary" />
+                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-background flex items-center justify-center mt-0.5 border-2 border-green-accent">
+                  <Check className="h-4 w-4 text-foreground" />
                 </div>
                 <span className="leading-relaxed">{benefit}</span>
               </div>
