@@ -3,7 +3,7 @@ import gymImage from '@assets/image_1760760774047.png';
 import boxingGlovesIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_46_19 PM_1760762803267.png';
 import clockIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_50_33 PM_1760763057602.png';
 import heartPulseIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_52_34 PM_1760763170454.png';
-import flexedArmIcon from '@assets/generated_images/Flexed_arm_strength_icon_801a0d2e.png';
+import flexedArmIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_54_10 PM_1760763267043.png';
 
 export default function WhatIsUBX() {
   const steps = [
