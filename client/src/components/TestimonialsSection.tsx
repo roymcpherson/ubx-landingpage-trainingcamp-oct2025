@@ -67,7 +67,7 @@ export default function TestimonialsSection() {
             >
               <div className="flex gap-1 mb-4">
                 {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} className="h-4 w-4 fill-primary text-primary" />
+                  <Star key={i} className="h-4 w-4 fill-green-accent text-green-accent" />
                 ))}
               </div>
               <p className="text-muted-foreground mb-4 leading-relaxed line-clamp-6">
