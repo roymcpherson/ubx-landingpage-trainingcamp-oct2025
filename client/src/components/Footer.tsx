@@ -1,4 +1,5 @@
 import { Instagram, Facebook, Mail, Phone, MapPin } from "lucide-react";
+import ubxLogo from '@assets/ubx_logo_vert_white_jpg_1760755235548.jpg';
 
 export default function Footer() {
   return (
@@ -6,7 +7,11 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           <div>
-            <h3 className="text-2xl font-display font-black mb-4">UBX</h3>
+            <img
+              src={ubxLogo}
+              alt="UBX Boxing + Strength"
+              className="h-16 w-auto mb-4"
+            />
             <p className="text-background/70 text-sm mb-4">
               South Brisbane - South Bank
             </p>
