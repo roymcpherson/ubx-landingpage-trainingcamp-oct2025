@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Calendar } from "lucide-react";
 import heroImage from '@assets/image_1760763852375.png';
-import heroTitle from '@assets/Gemini_Generated_Image_k4agb4k4agb4k4ag_1760775476615.png';
+import heroTitle from '@assets/Gemini_Generated_Image_w31hgw31hgw31hgw_1760775614331.png';
 
 export default function HeroSection() {
   const scrollToBooking = () => {
