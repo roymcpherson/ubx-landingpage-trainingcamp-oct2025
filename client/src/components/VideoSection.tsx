@@ -3,13 +3,13 @@ import { Play } from "lucide-react";
 
 export default function VideoSection() {
   return (
-    <section className="py-20 bg-background">
-      <div className="max-w-6xl mx-auto px-6">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl sm:text-5xl font-display font-black mb-4">
+    <section className="py-12 sm:py-16 lg:py-20 bg-background">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="text-center mb-8 sm:mb-12">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2">
             SEE UBX IN ACTION
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto px-4">
             Watch how UBX Training transforms lives through boxing and strength training
           </p>
         </div>

@@ -41,13 +41,13 @@ export default function ThreePillars() {
   ];
 
   return (
-    <section className="py-20 bg-background">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-display font-black mb-6">
+    <section className="py-12 sm:py-16 lg:py-20 bg-background">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="text-center mb-10 sm:mb-12 lg:mb-16">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-4 sm:mb-6 px-2">
             OUR 3 PILLARS
           </h2>
-          <div className="flex items-center justify-center gap-4 text-2xl sm:text-3xl font-display font-bold mb-6">
+          <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 lg:gap-4 text-lg xs:text-xl sm:text-2xl lg:text-3xl font-display font-bold mb-4 sm:mb-6 px-2">
             <span>TRAINING</span>
             <span className="text-primary">+</span>
             <span>NUTRITION</span>
@@ -56,12 +56,12 @@ export default function ThreePillars() {
             <span className="text-primary">=</span>
             <span className="text-primary">RESULTS</span>
           </div>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-sm sm:text-base lg:text-lg text-muted-foreground max-w-3xl mx-auto px-4">
             Your goal is to focus on these 3 key pillars. Our team is here to support you, guide you, keep you motivated and help you stay accountable.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {pillars.map((pillar, index) => (
             <Card
               key={index}

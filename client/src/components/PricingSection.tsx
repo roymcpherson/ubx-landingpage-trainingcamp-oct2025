@@ -25,22 +25,22 @@ export default function PricingSection() {
   };
 
   return (
-    <section id="pricing" className="py-20 bg-foreground text-background">
-      <div className="max-w-4xl mx-auto px-6">
-        <div className="text-center mb-12">
-          <div className="inline-flex items-center gap-2 bg-background/10 text-background px-4 py-2 rounded-full mb-4 border border-background/20">
-            <Star className="h-4 w-4 fill-current" />
-            <span className="text-sm font-semibold">LIMITED TIME OFFER</span>
+    <section id="pricing" className="py-12 sm:py-16 lg:py-20 bg-foreground text-background scroll-mt-20">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6">
+        <div className="text-center mb-8 sm:mb-10 lg:mb-12">
+          <div className="inline-flex items-center gap-2 bg-background/10 text-background px-3 sm:px-4 py-1.5 sm:py-2 rounded-full mb-3 sm:mb-4 border border-background/20">
+            <Star className="h-3 w-3 sm:h-4 sm:w-4 fill-current" />
+            <span className="text-xs sm:text-sm font-semibold">LIMITED TIME OFFER</span>
           </div>
-          <h2 className="text-4xl sm:text-5xl font-display font-black mb-4">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2">
             6 WEEK CHALLENGE
           </h2>
-          <p className="text-xl text-background/80">
+          <p className="text-base sm:text-lg lg:text-xl text-background/80 px-4">
             Interested in a 6 week strategy for results?
           </p>
         </div>
 
-        <Card className="p-8 md:p-12 bg-background text-foreground border-4 border-primary/20">
+        <Card className="p-6 sm:p-8 lg:p-12 bg-background text-foreground border-4 border-primary/20">
           <div className="text-center mb-8">
             <div className="text-6xl font-display font-black text-primary mb-2">
               $299

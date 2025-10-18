@@ -11,20 +11,20 @@ export default function LocationSection() {
   ];
 
   return (
-    <section className="py-20 bg-muted/30">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-display font-black mb-4">
+    <section className="py-12 sm:py-16 lg:py-20 bg-muted/30">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="text-center mb-10 sm:mb-12 lg:mb-16">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2">
             VISIT UBX SOUTH BRISBANE
           </h2>
-          <p className="text-xl text-muted-foreground">
+          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground px-4">
             Located in the heart of South Bank
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12">
-          <Card className="p-8 border-card-border">
-            <h3 className="text-2xl font-display font-bold mb-6">Contact Information</h3>
+        <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12">
+          <Card className="p-6 sm:p-8 border-card-border">
+            <h3 className="text-xl sm:text-2xl font-display font-bold mb-4 sm:mb-6">Contact Information</h3>
             
             <div className="space-y-6">
               <div className="flex items-start gap-4">
@@ -110,23 +110,23 @@ export default function LocationSection() {
             </div>
           </Card>
 
-          <Card className="p-8 border-card-border">
-            <div className="flex items-center gap-3 mb-6">
-              <Clock className="h-6 w-6 text-primary" />
-              <h3 className="text-2xl font-display font-bold">Opening Hours</h3>
+          <Card className="p-6 sm:p-8 border-card-border">
+            <div className="flex items-center gap-3 mb-4 sm:mb-6">
+              <Clock className="h-5 w-5 sm:h-6 sm:w-6 text-primary" />
+              <h3 className="text-xl sm:text-2xl font-display font-bold">Opening Hours</h3>
             </div>
 
-            <div className="space-y-6">
+            <div className="space-y-4 sm:space-y-6">
               <div>
-                <h4 className="font-semibold mb-3 text-primary">Staffed Hours</h4>
+                <h4 className="font-semibold mb-2 sm:mb-3 text-primary text-sm sm:text-base">Staffed Hours</h4>
                 {openingHours.map((hours, index) => (
                   <div
                     key={index}
-                    className="flex justify-between py-2 border-b border-border last:border-0"
+                    className="flex flex-col xs:flex-row xs:justify-between gap-1 xs:gap-2 py-2 border-b border-border last:border-0"
                     data-testid={`hours-${index}`}
                   >
-                    <span className="font-medium">{hours.day}</span>
-                    <span className="text-muted-foreground text-sm">{hours.staffed}</span>
+                    <span className="font-medium text-sm sm:text-base">{hours.day}</span>
+                    <span className="text-muted-foreground text-xs sm:text-sm">{hours.staffed}</span>
                   </div>
                 ))}
               </div>

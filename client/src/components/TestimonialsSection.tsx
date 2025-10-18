@@ -38,27 +38,27 @@ export default function TestimonialsSection() {
   ];
 
   return (
-    <section id="testimonials" className="py-20 bg-background">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-display font-black mb-4">
+    <section id="testimonials" className="py-12 sm:py-16 lg:py-20 bg-background scroll-mt-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="text-center mb-10 sm:mb-12 lg:mb-16">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2">
             SUCCESS STORIES
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto px-4">
             Hear from our UBX South Brisbane community members who have transformed their lives.
           </p>
         </div>
 
-        <div className="mb-16">
+        <div className="mb-8 sm:mb-12 lg:mb-16">
           <img
             src={communityImage}
             alt="UBX Community Training Together"
-            className="w-full rounded-2xl shadow-2xl max-h-96 object-cover object-[center_35%]"
+            className="w-full rounded-xl sm:rounded-2xl shadow-2xl max-h-72 sm:max-h-96 object-cover object-[center_35%]"
             data-testid="img-community"
           />
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
           {testimonials.map((testimonial, index) => (
             <Card
               key={index}

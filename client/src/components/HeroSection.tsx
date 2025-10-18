@@ -18,65 +18,66 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="relative h-[85vh] min-h-[600px] flex items-center justify-center overflow-hidden">
+    <section className="relative h-[90vh] min-h-[550px] sm:min-h-[600px] flex items-center justify-center overflow-hidden">
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${heroImage})` }}
       />
       <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/50 to-foreground/30" />
 
-      <div className="relative z-10 max-w-5xl mx-auto px-6 text-center text-background">
-        <div className="inline-flex items-center gap-2 bg-background/10 text-background px-4 py-2 rounded-full mb-6 text-sm font-semibold border border-background/20 backdrop-blur-sm">
-          <Calendar className="h-4 w-4" />
-          Starting October 27th, 2025
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center text-background">
+        <div className="inline-flex items-center gap-2 bg-background/10 text-background px-3 sm:px-4 py-1.5 sm:py-2 rounded-full mb-4 sm:mb-6 text-xs sm:text-sm font-semibold border border-background/20 backdrop-blur-sm">
+          <Calendar className="h-3 w-3 sm:h-4 sm:w-4" />
+          <span className="hidden xs:inline">Starting October 27th, 2025</span>
+          <span className="xs:hidden">Oct 27, 2025</span>
         </div>
 
-        <h1 className="text-5xl sm:text-6xl lg:text-7xl font-display font-black leading-tight mb-6">
+        <h1 className="text-4xl xs:text-5xl sm:text-6xl lg:text-7xl font-display font-black leading-tight mb-4 sm:mb-6">
           6 WEEK<br />TRAINING CAMP
         </h1>
 
-        <p className="text-xl sm:text-2xl font-bold mb-4 text-background/95">
+        <p className="text-lg xs:text-xl sm:text-2xl font-bold mb-3 sm:mb-4 text-background/95">
           RETHINK IMPOSSIBLE
         </p>
 
-        <p className="text-lg sm:text-xl mb-10 max-w-3xl mx-auto text-background/90 leading-relaxed">
+        <p className="text-base sm:text-lg lg:text-xl mb-8 sm:mb-10 max-w-3xl mx-auto text-background/90 leading-relaxed px-2">
           Transform your fitness with a coach-led, community-powered challenge combining boxing, strength training, and nutrition guidance.
         </p>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center px-4">
           <Button
             size="lg"
             onClick={scrollToBooking}
-            className="bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 px-8 py-6 text-lg font-bold group border-0"
+            className="w-full sm:w-auto bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 px-6 sm:px-8 py-5 sm:py-6 text-base sm:text-lg font-bold group border-0"
             data-testid="button-book-trial-hero"
           >
             Book Your Free Trial
-            <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+            <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5 group-hover:translate-x-1 transition-transform" />
           </Button>
 
           <Button
             size="lg"
             variant="outline"
             onClick={scrollToLearnMore}
-            className="border-2 border-background text-background bg-background/10 backdrop-blur-sm hover:bg-background hover:text-foreground px-8 py-6 text-lg font-semibold"
+            className="w-full sm:w-auto border-2 border-background text-background bg-background/10 backdrop-blur-sm hover:bg-background hover:text-foreground px-6 sm:px-8 py-5 sm:py-6 text-base sm:text-lg font-semibold"
             data-testid="button-learn-more"
           >
             Learn More
           </Button>
         </div>
 
-        <div className="mt-12 grid grid-cols-3 gap-8 max-w-2xl mx-auto">
+        <div className="mt-8 sm:mt-12 grid grid-cols-3 gap-3 xs:gap-4 sm:gap-8 max-w-2xl mx-auto px-2">
           <div>
-            <div className="text-3xl sm:text-4xl font-display font-black text-background">$299</div>
-            <div className="text-sm text-background/80 mt-1">6 Week Challenge</div>
+            <div className="text-2xl xs:text-3xl sm:text-4xl font-display font-black text-background">$299</div>
+            <div className="text-xs sm:text-sm text-background/80 mt-0.5 sm:mt-1">6 Week Challenge</div>
           </div>
           <div>
-            <div className="text-3xl sm:text-4xl font-display font-black text-green-accent">FREE</div>
-            <div className="text-sm text-background/80 mt-1">Train Until Oct 27</div>
+            <div className="text-2xl xs:text-3xl sm:text-4xl font-display font-black text-green-accent">FREE</div>
+            <div className="text-xs sm:text-sm text-background/80 mt-0.5 sm:mt-1">Train Until Oct 27</div>
           </div>
           <div>
-            <div className="text-3xl sm:text-4xl font-display font-black text-background">$4K+</div>
-            <div className="text-sm text-background/80 mt-1">Bali Retreat Prize</div>
+            <div className="text-2xl xs:text-3xl sm:text-4xl font-display font-black text-background">$4K+</div>
+            <div className="text-xs sm:text-sm text-background/80 mt-0.5 sm:mt-1">Bali Retreat Prize</div>
           </div>
         </div>
       </div>

@@ -4,6 +4,12 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Smooth scroll with offset for fixed navigation */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
 /* LIGHT MODE */
 :root {
   --button-outline: rgba(0,0,0, .10);

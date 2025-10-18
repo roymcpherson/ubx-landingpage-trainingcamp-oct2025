@@ -35,18 +35,18 @@ export default function WhatIsUBX() {
   ];
 
   return (
-    <section id="what-is-ubx" className="py-20 bg-background">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-display font-black mb-4">
+    <section id="what-is-ubx" className="py-12 sm:py-16 lg:py-20 bg-background scroll-mt-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="text-center mb-10 sm:mb-12 lg:mb-16">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2">
             BOXING IS FOR EVERYONE
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto px-4">
             Welcome to UBX - where flexible training meets incredible results. No timetables, no stress, just you and your goals.
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center mb-10 sm:mb-12 lg:mb-16">
           <div>
             <img
               src={gymImage}
@@ -56,9 +56,9 @@ export default function WhatIsUBX() {
             />
           </div>
 
-          <div className="space-y-8">
+          <div className="space-y-6 sm:space-y-8">
             {steps.map((step, idx) => (
-              <div key={step.number} className="flex gap-4" data-testid={`step-${step.number}`}>
+              <div key={step.number} className="flex gap-3 sm:gap-4" data-testid={`step-${step.number}`}>
                 <div className="flex-shrink-0">
                   <div className="w-12 h-12 rounded-full flex items-center justify-center">
                     <img 
@@ -69,8 +69,8 @@ export default function WhatIsUBX() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold mb-2">{step.title}</h3>
-                  <p className="text-muted-foreground leading-relaxed">{step.description}</p>
+                  <h3 className="text-lg sm:text-xl font-bold mb-1 sm:mb-2">{step.title}</h3>
+                  <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">{step.description}</p>
                 </div>
               </div>
             ))}
