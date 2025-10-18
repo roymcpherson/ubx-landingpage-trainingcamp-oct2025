@@ -15,7 +15,7 @@ export default function BenchmarkExercises() {
       equipment: "Rower",
       goal: "Max Calories",
       image: rowImage,
-      color: "bg-chart-1",
+      color: "bg-green-accent",
     },
     {
       icon: Activity,
@@ -36,7 +36,7 @@ export default function BenchmarkExercises() {
       equipment: "Ski Erg",
       goal: "Max Distance",
       image: skiErgImage,
-      color: "bg-chart-4",
+      color: "bg-green-accent",
     },
   ];
 
@@ -78,7 +78,7 @@ export default function BenchmarkExercises() {
 
               <div className="p-6 space-y-4">
                 <div className="flex items-center gap-3">
-                  <benchmark.icon className="h-5 w-5 text-primary" />
+                  <benchmark.icon className="h-5 w-5 text-green-accent" />
                   <div>
                     <p className="text-xs text-muted-foreground">Duration</p>
                     <p className="font-semibold">{benchmark.duration}</p>
@@ -92,7 +92,7 @@ export default function BenchmarkExercises() {
 
                 <div>
                   <p className="text-xs text-muted-foreground mb-1">Goal</p>
-                  <p className="font-bold text-lg text-primary">{benchmark.goal}</p>
+                  <p className="font-bold text-lg text-green-accent">{benchmark.goal}</p>
                 </div>
 
                 {benchmark.details && (
