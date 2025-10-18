@@ -41,7 +41,7 @@ export default function HeroSection() {
         />
 
         <p className="text-sm xs:text-base sm:text-lg font-bold mb-2 text-background/95">
-          RETHINK IMPOSSIBLE
+          // RETHINK IMPOSSIBLE
         </p>
 
         <p className="text-xs xs:text-sm sm:text-base mb-3 sm:mb-4 max-w-2xl mx-auto text-background/90 leading-relaxed px-2">
