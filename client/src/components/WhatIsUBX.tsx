@@ -2,7 +2,7 @@ import { Card } from "@/components/ui/card";
 import gymImage from '@assets/image_1760760774047.png';
 import boxingGlovesIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_46_19 PM_1760762803267.png';
 import clockIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_50_33 PM_1760763057602.png';
-import heartPulseIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_52_34 PM_1760763170454.png';
+import heartPulseIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_55_55 PM_1760763371459.png';
 import flexedArmIcon from '@assets/ChatGPT Image Oct 18, 2025, 02_54_10 PM_1760763267043.png';
 
 export default function WhatIsUBX() {
