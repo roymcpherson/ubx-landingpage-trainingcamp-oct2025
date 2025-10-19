@@ -27,7 +27,7 @@ export default function UBXBooking() {
             <img src={tripleChevronIcon} alt="" className="h-6 w-3 sm:h-8 sm:w-5 lg:h-10 lg:w-7 rotate-90" />
           </h2>
           <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto px-4">
-            Sign up for the 6 Week Training Camp. Choose your start time and secure your spot.
+            Enter your details below to secure your spot!
           </p>
         </div>
 
