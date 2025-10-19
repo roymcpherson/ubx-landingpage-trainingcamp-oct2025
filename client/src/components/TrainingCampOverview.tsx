@@ -21,7 +21,7 @@ export default function TrainingCampOverview() {
   ];
 
   return (
-    <section id="training-camp" className="py-12 sm:py-16 lg:py-20 bg-foreground text-background scroll-mt-16">
+    <section id="training-camp" className="py-12 sm:py-16 lg:py-20 bg-foreground text-background scroll-mt-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-10 sm:mb-12 lg:mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-4 sm:mb-6 px-2">
