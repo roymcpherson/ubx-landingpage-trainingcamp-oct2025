@@ -31,11 +31,11 @@ export default function HeroSection() {
       />
       <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/50 to-foreground/30" />
 
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center text-background pt-16 sm:pt-4 pb-4">
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center text-background pt-8 sm:pt-0 pb-4">
         <img
           src={heroTitle}
           alt="Training UBX Camp"
-          className="w-full max-w-md sm:max-w-lg mx-auto mt-8 sm:mt-12 mb-4 sm:mb-6 px-4"
+          className="w-full max-w-md sm:max-w-lg mx-auto mt-16 mb-4 sm:mb-6 px-4"
           data-testid="img-hero-title"
         />
 
