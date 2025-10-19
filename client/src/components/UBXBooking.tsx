@@ -70,7 +70,7 @@ export default function UBXBooking() {
             data-testid="button-just-signed-up"
           >
             <CheckCircle2 className="mr-2 h-5 w-5 sm:h-6 sm:w-6" />
-            <span className="text-left">YES!!! I just signed up and can't wait to get started!! What now?</span>
+            <span className="text-left">I just signed up! What's next?</span>
           </Button>
 
           <Button
