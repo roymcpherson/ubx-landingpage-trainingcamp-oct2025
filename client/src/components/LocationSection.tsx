@@ -143,6 +143,25 @@ export default function LocationSection() {
             </div>
           </Card>
         </div>
+
+        <div className="mt-12 sm:mt-16 text-center">
+          <Card className="p-8 md:p-12 border-green-accent/20 border-2">
+            <h3 className="text-2xl sm:text-3xl font-display font-black mb-4">Have Questions?</h3>
+            <p className="text-base sm:text-lg text-muted-foreground mb-6 max-w-2xl mx-auto">
+              Not sure if UBX is right for you? Book a free consultation call with our team. No pressure, no sales pitch - just honest answers.
+            </p>
+            <Button
+              size="lg"
+              asChild
+              className="bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 px-8 py-6 text-lg font-bold border-0"
+              data-testid="button-book-call"
+            >
+              <a href="https://calendly.com/ubxsouthbank/lets-talk" target="_blank" rel="noopener noreferrer">
+                Book a Call
+              </a>
+            </Button>
+          </Card>
+        </div>
       </div>
     </section>
   );
