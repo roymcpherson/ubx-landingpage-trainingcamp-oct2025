@@ -6,76 +6,58 @@ import communityImage from '@assets/image_1760760425811.png';
 export default function TestimonialsSection() {
   const testimonials = [
     {
-      name: "lb ben johnston",
+      name: "Akihisa T.",
+      text: "Visited from UBX Japan! Great hospitality, clean gym, great coaches, so lovery.",
+      rating: 5,
+      date: "October 17, 2025",
+    },
+    {
+      name: "Jaeyi L.",
+      text: "The best gym in my life!! Thank you All",
+      rating: 5,
+      date: "October 9, 2025",
+    },
+    {
+      name: "Ben J.",
       text: "Today marks my 75th visit, been going regularly this year. I've been challenged but also empowered each week do to the best I can. It's been great to have a gym that's structured for me, each day it's slightly different and I can push myself where possible. On top of that, there's always a staff member here to help guide me if I'm doing things wrong or need to challenge myself more. It's not the cheapest but I've gotten so much out of it. Here's to visit 100 in the future.",
       rating: 5,
-      date: "2024",
+      date: "September 5, 2025",
     },
     {
-      name: "Tom Danieluk",
+      name: "Tom D.",
       text: "UBX has completely changed my life. I tried numerous different ways to exercise with varying results, always struggling to persist. I tried UBX once and knew I found my gym for life. What sets UBX apart is the atmosphere and pre-set workout regimes. It's not your typical gym. Every session is different and unique, so it never gets boring. Start times are flexible so it fits my busy schedule very well. The trainers are awesome and always willing to offer advice, their boxing training skills are outstanding, and they somehow always know exactly when you need that little extra push. I've lost 25 kg, gained strength I didn't know I had, and found a community that genuinely motivates me to keep pushing. I highly recommend you try it, you'll get hooked for sure.",
       rating: 5,
-      date: "2024",
+      date: "August 29, 2025",
     },
     {
-      name: "Karyn Lohse",
-      text: "UBX Southbank has such a good energy the moment you walk in – friendly, welcoming, and upbeat. The staff are absolutely awesome – super encouraging and always up for a chat or to help with technique. It never feels intimidating, just really motivating. I love the flexibility – no contracts, no set class times – you can literally walk in and start training when it suits you. That makes it so easy to stay consistent, especially with how busy life gets. The location is perfect too, just a short walk from the Cultural Centre busway and South Brisbane train station. If you're after a fun, supportive and convenient gym with a great community feel – this is it!",
+      name: "Joshua P.",
+      text: "Very welcoming culture. Great cardio workout as well. 100% reccomend coming down and giving it a try",
       rating: 5,
-      date: "2024",
+      date: "August 14, 2025",
     },
     {
-      name: "Christine Matheson",
-      text: "I absolutely love coming to this gym as it offers the perfect combination of gym fitness and boxing skills without having to get into a ring. The vibe is upbeat and the trainers are welcoming and skilled. The training area is spacious and super clean. And you can train any time with extended access. I always leave feeling happier and stronger! Thanks Sushil for creating such a wonderful fitness destination!",
+      name: "Kris W.",
+      text: "Great friendly and very professional gym. Sush is so encouraging and keeps me coming back! Definitely recommend UBX Southbank.",
       rating: 5,
-      date: "2024",
+      date: "August 8, 2025",
     },
     {
-      name: "Cheryl Smith",
-      text: "UBX South Brisbane was the perfect find for us. Absolutely love training here! The gym is always clean and tidy, with great facilities that make every session enjoyable. The team is incredibly supportive and attentive, always ready to help and offer guidance when needed. From the moment we joined, we felt welcomed and encouraged to hit our fitness goals. Suchil responds quickly to any enquiries and we found the flexible and affordable pricing options are a huge bonus, making it accessible for anyone looking to stay consistent with their training. UBX Southbank is the place to be, the energy, support, and the overall vibe are unmatched.",
-      rating: 5,
-      date: "2024",
-    },
-    {
-      name: "Simon S",
-      text: "This gym is absolutely amazing! The service here is top-notch, and the trainers are incredibly supportive and knowledgeable. The workouts are challenging yet enjoyable, and the results speak for themselves. I've never felt stronger or more motivated! With their flexible schedule and personalized boxing approach, I know I'll never need another gym. Highly recommend to anyone looking to achieve their fitness goals!",
-      rating: 5,
-      date: "2024",
-    },
-    {
-      name: "Sean O'Connor",
-      text: "Love this place! Been a member at UBX for over 2 years and over 200 visits. After trying other gyms this is only one that has kept me consistent. Each day is a different workout, working closely one on one with coaches. 45mins and get total workout. Best part for me is arriving on my schedule and just jumping into a round with no set class times. Various workshops are held to enhance boxing skills and overall health. Great to be celebrated with milestones from the team.",
-      rating: 5,
-      date: "2024",
-    },
-    {
-      name: "Emelie Boström Hoppa",
-      text: "I have been a member here for 2+ years. Becoming a member at UBX Southbank has been life changing for me. It's a great motivation and a lovely atmosphere. The trainers and the owner are always there to support you to do your best. I Would 100% recommend anyone to join this gym if you are looking to improve your boxing skills and have fun while you're training!",
-      rating: 5,
-      date: "2024",
-    },
-    {
-      name: "Sunny Jun",
-      text: "Best gym ever. I have been a member over three months. Instructors are super friendly and have great couching skills. I enjoy going there and learning boxing and strength. Plus gym members are very friendly as well. So grateful I found the gym I like.",
-      rating: 5,
-      date: "2024",
-    },
-    {
-      name: "Alisha Hogg",
-      text: "Couldn't recommend UBX more! I always look forward to going and it really is a friendly, motivating and buzzing environment. The coaches are amazing and couldn't ask for a better atmosphere!",
-      rating: 5,
-      date: "2024",
-    },
-    {
-      name: "Francesco Armentano",
+      name: "Francesco A.",
       text: "It's a community that welcomes you and helps you build skills, form, confidence, motivation and discipline. You also get fit in the process!",
       rating: 5,
-      date: "2024",
+      date: "August 8, 2025",
     },
     {
-      name: "Keonee Cho",
-      text: "Excellent trainers, along with always clean facilities! They pay attention to the members and provide detailed alternatives for exercises, which has been very helpful for my workouts!",
+      name: "Geraint H.",
+      text: "Back at ubox after a break. Loving the flexibility of coming in between my shift. Great place to work out",
       rating: 5,
-      date: "2024",
+      date: "August 5, 2025",
+    },
+    {
+      name: "Karyn L.",
+      text: "UBX Southbank has such a good energy the moment you walk in – friendly, welcoming, and upbeat. The staff are absolutely awesome – super encouraging and always up for a chat or to help with technique. It never feels intimidating, just really motivating. I love the flexibility – no contracts, no set class times – you can literally walk in and start training when it suits you. That makes it so easy to stay consistent, especially with how busy life gets. The location is perfect too, just a short walk from the Cultural Centre busway and South Brisbane train station. If you're after a fun, supportive and convenient gym with a great community feel – this is it!",
+      rating: 5,
+      date: "July 31, 2025",
     },
   ];
 
@@ -90,7 +72,7 @@ export default function TestimonialsSection() {
             Hear from our UBX South Brisbane community members who have transformed their lives.
           </p>
           <p className="text-sm text-green-accent font-semibold mt-2">
-            Recent Google Reviews • 2024
+            Recent Google Reviews • 2025
           </p>
         </div>
 
@@ -138,7 +120,7 @@ export default function TestimonialsSection() {
           <p className="text-lg font-semibold text-center">
             "UBX has completely changed my life. I've lost 25 kg, gained strength I didn't know I had, and found a community that genuinely motivates me to keep pushing."
           </p>
-          <p className="text-center text-muted-foreground mt-2">— Tom Danieluk, Member</p>
+          <p className="text-center text-muted-foreground mt-2">— Tom D., Member</p>
         </Card>
 
         <CTASection 
