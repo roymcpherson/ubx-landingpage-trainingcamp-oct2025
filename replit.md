@@ -14,6 +14,10 @@ This is a marketing landing page for UBX South Brisbane's 6 Week Training Camp f
 - Updated pricing and stats messaging to reflect $299 pricing structure
 - Added Brad Harrington Training Cycle video (YouTube ID: I1h1NW7zU60) to Training Phases section
 - Simplified Fight Night section by removing celebration image and three stat cards
+- Implemented sticky pricing assurance bar ($299 all-inclusive messaging, Dec 8th rollover details)
+- Added dual-path post-booking flow with two CTA buttons ("Just signed up" and "Have questions")
+- Created welcome modal with Calendly induction booking and Training Camp app download links
+- Created questions modal with Calendly consultation booking for prospects needing more information
 
 ## User Preferences
 
