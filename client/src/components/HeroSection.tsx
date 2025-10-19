@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Calendar } from "lucide-react";
+import { Calendar } from "lucide-react";
 import heroImage from '@assets/image_1760763852375.png';
 import heroTitle from '@assets/ChatGPT Image Oct 18, 2025, 05_59_23 PM_1760774383375.png';
 import chevronIcon from '@assets/ubx_white_chevron_1760847193190.png';
@@ -55,9 +55,8 @@ export default function HeroSection() {
             className="w-full sm:w-auto bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 px-5 sm:px-7 py-3 sm:py-4 text-sm sm:text-base font-bold group border-0 flex items-center justify-center gap-2"
             data-testid="button-join-now-hero"
           >
-            <img src={chevronIcon} alt="" className="h-3 w-3 sm:h-4 sm:w-4" />
+            <img src={chevronIcon} alt="" className="h-3 w-3 sm:h-4 sm:w-4 rotate-90" />
             JOIN NOW
-            <ArrowRight className="ml-1 h-3 w-3 sm:h-4 sm:w-4 group-hover:translate-x-1 transition-transform" />
           </Button>
 
           <Button

@@ -2,7 +2,16 @@
 
 ## Overview
 
-This is a marketing landing page for UBX South Brisbane's 6 Week Training Camp fitness challenge. The application promotes a coach-led, community-powered fitness program combining boxing and strength training, starting October 27th, 2025. The site is designed to convert visitors into trial bookings through compelling content, testimonials, and clear calls-to-action.
+This is a marketing landing page for UBX South Brisbane's 6 Week Training Camp fitness challenge. The application promotes a coach-led, community-powered fitness program combining boxing and strength training, starting October 27th, 2025. The site is designed to convert visitors into paid program sign-ups through compelling content, testimonials, and clear calls-to-action.
+
+**Recent Changes (October 2025)**:
+- Replaced all "Book Your Free Trial" messaging with paid program CTAs: "JOIN NOW", "LET'S GET STARTED", "IT STARTS NOW"
+- Integrated UBX Training booking widget (iframe) for direct signup and payment
+- Repositioned from free trial offering to paid $299 All-Inclusive program
+- Added white chevron graphics to all primary CTAs, rotated 90 degrees (pointing downward)
+- Removed arrow icons from CTA buttons for cleaner design
+- Updated hero section with custom "TRAINING UBX CAMP" image title and glowing effect
+- Updated pricing and stats messaging to reflect $299 pricing structure
 
 ## User Preferences
 

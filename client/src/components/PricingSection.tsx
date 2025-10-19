@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Check, Star, ArrowRight } from "lucide-react";
+import { Check, Star } from "lucide-react";
 import chevronIcon from '@assets/ubx_white_chevron_1760847193190.png';
 
 export default function PricingSection() {
@@ -76,9 +76,8 @@ export default function PricingSection() {
             className="w-full bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 text-lg py-6 font-bold border-0 flex items-center justify-center gap-2"
             data-testid="button-join-now-pricing"
           >
-            <img src={chevronIcon} alt="" className="h-5 w-5" />
+            <img src={chevronIcon} alt="" className="h-5 w-5 rotate-90" />
             JOIN NOW
-            <ArrowRight className="ml-1 h-5 w-5" />
           </Button>
 
           <div className="mt-6 pt-6 border-t border-border space-y-2 text-sm text-muted-foreground">

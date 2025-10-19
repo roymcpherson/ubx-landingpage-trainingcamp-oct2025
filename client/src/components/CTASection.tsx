@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
 import chevronIcon from '@assets/ubx_white_chevron_1760847193190.png';
 
 interface CTASectionProps {
@@ -43,9 +42,8 @@ export default function CTASection({
           className="bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 px-8 py-6 text-lg font-bold group border-0 flex items-center justify-center gap-2"
           data-testid="button-lets-get-started-cta"
         >
-          <img src={chevronIcon} alt="" className="h-5 w-5" />
+          <img src={chevronIcon} alt="" className="h-5 w-5 rotate-90" />
           LET'S GET STARTED
-          <ArrowRight className="ml-1 h-5 w-5 group-hover:translate-x-1 transition-transform" />
         </Button>
       </div>
     </div>
