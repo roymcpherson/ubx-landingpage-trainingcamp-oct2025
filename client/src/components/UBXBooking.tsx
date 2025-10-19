@@ -11,6 +11,7 @@ import {
 import { CheckCircle2, MessageCircle } from "lucide-react";
 import chevronIcon from '@assets/ubx_white_chevron_1760847193190.png';
 import blackChevronIcon from '@assets/ubx_black_chevron_1760761178070.png';
+import tripleChevronIcon from '@assets/ubx_black_chevron_1760917165925.png';
 
 export default function UBXBooking() {
   const [showWelcomeModal, setShowWelcomeModal] = useState(false);
@@ -21,9 +22,9 @@ export default function UBXBooking() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-8 sm:mb-10 lg:mb-12">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2 flex items-center justify-center gap-2 sm:gap-3">
-            <span className="text-foreground">«««</span>
+            <img src={tripleChevronIcon} alt="" className="h-6 w-6 sm:h-8 sm:w-8 lg:h-10 lg:w-10 rotate-180" />
             IT STARTS NOW
-            <span className="text-foreground">»»»</span>
+            <img src={tripleChevronIcon} alt="" className="h-6 w-6 sm:h-8 sm:w-8 lg:h-10 lg:w-10" />
           </h2>
           <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto px-4">
             Sign up for the 6 Week Training Camp. Choose your start time and secure your spot.
