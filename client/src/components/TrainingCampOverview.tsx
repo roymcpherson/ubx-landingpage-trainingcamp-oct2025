@@ -53,8 +53,11 @@ export default function TrainingCampOverview() {
             </div>
 
             <div className="mt-12 p-6 bg-primary/5 rounded-lg border-l-4 border-primary">
-              <p className="text-lg font-semibold text-center">
-                Transform your body and mindset with elite boxing and strength training, expert nutrition guidance, and an unstoppable community pushing you to crush every goal.
+              <p className="text-sm font-semibold text-center text-muted-foreground mb-2">
+                // RETHINK IMPOSSIBLE
+              </p>
+              <p className="text-lg font-bold text-center">
+                Achieve Results You Never Thought Possible!
               </p>
             </div>
           </Card>
