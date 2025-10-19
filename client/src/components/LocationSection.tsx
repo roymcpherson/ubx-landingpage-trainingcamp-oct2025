@@ -118,7 +118,7 @@ export default function LocationSection() {
 
             <div className="space-y-4 sm:space-y-6">
               <div>
-                <h4 className="font-semibold mb-2 sm:mb-3 text-primary text-sm sm:text-base">Staffed Hours</h4>
+                <h4 className="font-semibold mb-2 sm:mb-3 text-primary text-sm sm:text-base">Coached Hours</h4>
                 {openingHours.map((hours, index) => (
                   <div
                     key={index}
