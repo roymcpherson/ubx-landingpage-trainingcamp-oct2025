@@ -1,6 +1,5 @@
 import { Card } from "@/components/ui/card";
 import { PartyPopper, Trophy, Users, Star } from "lucide-react";
-import celebrationImage from '@assets/generated_images/Fight_Night_celebration_e545ef71.png';
 
 export default function FightNightSection() {
   const fightNightActivities = [
@@ -62,14 +61,7 @@ export default function FightNightSection() {
           </div>
 
           <div>
-            <img
-              src={celebrationImage}
-              alt="Fight Night Celebration"
-              className="rounded-2xl shadow-2xl w-full"
-              data-testid="img-fight-night"
-            />
-
-            <div className="mt-6 grid grid-cols-3 gap-2 sm:gap-4">
+            <div className="grid grid-cols-3 gap-2 sm:gap-4">
               <Card className="p-3 sm:p-4 bg-background text-foreground text-center">
                 <Users className="h-5 w-5 sm:h-6 sm:w-6 mx-auto mb-1 sm:mb-2 text-green-accent" />
                 <div className="text-lg sm:text-xl lg:text-2xl font-display font-black text-green-accent break-words">100+</div>
