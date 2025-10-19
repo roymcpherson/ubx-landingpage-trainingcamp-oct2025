@@ -158,6 +158,30 @@ export default function TestimonialsSection() {
       rating: 5,
       date: "August 22, 2024",
     },
+    {
+      name: "Mike L.",
+      text: "Completely new to boxing but the coaches are super nice and helpful, they encourage you all the time and help with anything. The training program is great too!",
+      rating: 5,
+      date: "August 19, 2024",
+    },
+    {
+      name: "Alisha H.",
+      text: "Couldn't recommend UBX more! I always look forward to going and it really is a friendly, motivating and buzzing environment. The coaches are amazing and couldn't ask for a better atmosphere!",
+      rating: 5,
+      date: "August 11, 2024",
+    },
+    {
+      name: "Sunny J.",
+      text: "Best gym ever. I have been a member over three months. Instructors are super friendly and have great couching skills. I enjoy going there and learning boxing and strength. Plus gym members are very friendly as well. So grateful I found the gym I like.",
+      rating: 5,
+      date: "August 10, 2024",
+    },
+    {
+      name: "Jake S.",
+      text: "Amazing gym! Has everything you need everything set out for you no set class times so don't have to worry if your running behind! Great location and trainers are fantastic!",
+      rating: 5,
+      date: "August 8, 2024",
+    },
   ];
 
   const REVIEWS_PER_PAGE = 9;
