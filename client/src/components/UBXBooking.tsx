@@ -21,10 +21,10 @@ export default function UBXBooking() {
     <section id="book-trial" className="py-12 sm:py-16 lg:py-20 bg-background scroll-mt-0">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-8 sm:mb-10 lg:mb-12">
-          <h2 className="sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2 flex items-center justify-center gap-4 sm:gap-5 lg:gap-6 text-[54px]">
-            <img src={tripleChevronIcon} alt="" className="h-6 w-3 sm:h-8 sm:w-5 lg:h-10 lg:w-7 rotate-[270deg]" />
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2 flex items-center justify-center gap-3 sm:gap-5 lg:gap-6">
+            <img src={tripleChevronIcon} alt="" className="h-5 w-2.5 sm:h-8 sm:w-5 lg:h-10 lg:w-7 rotate-[270deg]" />
             IT STARTS NOW
-            <img src={tripleChevronIcon} alt="" className="h-6 w-3 sm:h-8 sm:w-5 lg:h-10 lg:w-7 rotate-90" />
+            <img src={tripleChevronIcon} alt="" className="h-5 w-2.5 sm:h-8 sm:w-5 lg:h-10 lg:w-7 rotate-90" />
           </h2>
           <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto px-4">
             Enter your details below to secure your spot!
