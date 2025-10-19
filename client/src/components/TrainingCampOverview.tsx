@@ -54,7 +54,7 @@ export default function TrainingCampOverview() {
 
             <div className="mt-12 p-6 bg-primary/5 rounded-lg border-l-4 border-primary">
               <p className="text-lg font-semibold text-center">
-                During the challenge, members get access to a world-class boxing and strength training program, nutrition guidance and full community support. All designed to maximize enjoyment and results.
+                During the challenge, members get access to a world-class boxing and strength training program, nutrition guidance and full community support.
               </p>
             </div>
           </Card>
