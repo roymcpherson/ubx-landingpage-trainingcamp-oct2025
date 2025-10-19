@@ -13,7 +13,14 @@ export default function Homepage() {
             alt="UBX Training Logo" 
             className="h-24 mx-auto mb-6"
           />
-          <h1 className="text-4xl md:text-5xl font-display font-black mb-4">
+          <h1 
+            className="text-4xl md:text-5xl font-display font-black mb-4"
+            style={{
+              WebkitTextStroke: '2px currentColor',
+              WebkitTextFillColor: 'transparent',
+              color: '#000'
+            }}
+          >
             UBX TRAINING SOUTH BRISBANE
           </h1>
           <p className="text-lg text-muted-foreground">
