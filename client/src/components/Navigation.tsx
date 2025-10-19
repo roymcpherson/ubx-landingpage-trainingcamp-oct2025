@@ -66,7 +66,7 @@ export default function Navigation() {
               className="bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 border-0 flex items-center gap-1.5"
               data-testid="button-join-now-nav"
             >
-              <img src={chevronIcon} alt="" className="h-3.5 w-3.5" />
+              <img src={chevronIcon} alt="" className="h-3.5 w-3.5 rotate-90" />
               JOIN NOW
             </Button>
           </div>
@@ -115,7 +115,7 @@ export default function Navigation() {
               className="w-full bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 border-0 flex items-center justify-center gap-2"
               data-testid="button-join-now-mobile"
             >
-              <img src={chevronIcon} alt="" className="h-3.5 w-3.5" />
+              <img src={chevronIcon} alt="" className="h-3.5 w-3.5 rotate-90" />
               JOIN NOW
             </Button>
           </div>
