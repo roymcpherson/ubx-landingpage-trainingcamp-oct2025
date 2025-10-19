@@ -13,7 +13,7 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import PrizeSection from "@/components/PrizeSection";
 import MyZoneSection from "@/components/MyZoneSection";
 import FightNightSection from "@/components/FightNightSection";
-import CalendlyBooking from "@/components/CalendlyBooking";
+import UBXBooking from "@/components/UBXBooking";
 import LocationSection from "@/components/LocationSection";
 import Footer from "@/components/Footer";
 
@@ -35,7 +35,7 @@ export default function Home() {
       <TestimonialsSection />
       <PrizeSection />
       <FightNightSection />
-      <CalendlyBooking />
+      <UBXBooking />
       <LocationSection />
       <Footer />
     </div>
