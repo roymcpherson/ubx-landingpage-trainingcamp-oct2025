@@ -75,8 +75,8 @@ export default function HeroSection() {
             <div className="text-[10px] xs:text-xs sm:text-sm text-background/80 mt-0.5">6 Week Challenge</div>
           </div>
           <div>
-            <div className="text-xl xs:text-2xl sm:text-3xl font-display font-black text-green-accent">$299</div>
-            <div className="text-[10px] xs:text-xs sm:text-sm text-background/80 mt-0.5">All Inclusive</div>
+            <div className="text-xl xs:text-2xl sm:text-3xl font-display font-black text-green-accent">TRAIN FREE</div>
+            <div className="text-[10px] xs:text-xs sm:text-sm text-background/80 mt-0.5">Until Training Camp Kickoff</div>
           </div>
           <div>
             <div className="text-xl xs:text-2xl sm:text-3xl font-display font-black text-background">$4K+</div>
