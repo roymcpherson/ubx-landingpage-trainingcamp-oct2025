@@ -32,8 +32,8 @@ export default function TrainingCampOverview() {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-[1fr,300px] gap-8 max-w-6xl mx-auto items-start">
-          <Card className="p-8 md:p-12 bg-background text-foreground">
+        <div className="grid lg:grid-cols-[1fr,300px] gap-8 max-w-6xl mx-auto items-stretch">
+          <Card className="p-8 md:p-12 bg-background text-foreground flex flex-col">
             <h3 className="text-3xl font-display font-bold mb-8 text-center">
               What's Included
             </h3>
@@ -52,7 +52,7 @@ export default function TrainingCampOverview() {
               ))}
             </div>
 
-            <div className="mt-12 p-6 bg-primary/5 rounded-lg border-l-4 border-primary">
+            <div className="mt-auto pt-12 p-6 bg-primary/5 rounded-lg border-l-4 border-primary">
               <p className="text-2xl font-black text-center mb-2">
                 // RETHINK IMPOSSIBLE
               </p>
