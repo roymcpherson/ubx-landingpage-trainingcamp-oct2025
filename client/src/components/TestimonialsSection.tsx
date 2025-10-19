@@ -191,7 +191,7 @@ export default function TestimonialsSection() {
   const currentTestimonials = testimonials.slice(startIndex, endIndex);
 
   return (
-    <section id="testimonials" className="py-12 sm:py-16 lg:py-20 bg-background scroll-mt-2">
+    <section id="testimonials" className="py-12 sm:py-16 lg:py-20 bg-background scroll-mt-0">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-10 sm:mb-12 lg:mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2">
