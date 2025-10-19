@@ -2,7 +2,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Timer, Activity, Zap } from "lucide-react";
 import rowImage from '@assets/image_1760848805312.png';
-import medBallImage from '@assets/generated_images/Medicine_ball_benchmark_0f2b2e57.png';
+import medBallImage from '@assets/image_1760849283729.png';
 import skiErgImage from '@assets/image_1760849078438.png';
 
 export default function BenchmarkExercises() {
