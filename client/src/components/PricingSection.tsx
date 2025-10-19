@@ -25,7 +25,7 @@ export default function PricingSection() {
   };
 
   return (
-    <section id="pricing" className="py-12 sm:py-16 lg:py-20 bg-foreground text-background scroll-mt-24">
+    <section id="pricing" className="py-12 sm:py-16 lg:py-20 bg-foreground text-background scroll-mt-32">
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-8 sm:mb-10 lg:mb-12">
           <div className="inline-flex items-center gap-2 bg-background/10 text-background px-3 sm:px-4 py-1.5 sm:py-2 rounded-full mb-3 sm:mb-4 border border-background/20">
