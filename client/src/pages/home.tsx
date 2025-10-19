@@ -22,8 +22,8 @@ export default function Home() {
     <div className="min-h-screen">
       <Navigation />
       <HeroSection />
-      <VideoSection />
       <WhatIsUBX />
+      <VideoSection />
       <TrainingCampOverview />
       <ThreePillars />
       <TrainingPhases />
