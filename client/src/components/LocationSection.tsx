@@ -144,7 +144,7 @@ export default function LocationSection() {
           </Card>
         </div>
 
-        <div className="mt-12 sm:mt-16 text-center">
+        <div className="mt-8 sm:mt-10 text-center">
           <Card className="p-8 md:p-12 border-green-accent/20 border-2">
             <h3 className="text-2xl sm:text-3xl font-display font-black mb-4">Have Questions?</h3>
             <p className="text-base sm:text-lg text-muted-foreground mb-6 max-w-2xl mx-auto">
