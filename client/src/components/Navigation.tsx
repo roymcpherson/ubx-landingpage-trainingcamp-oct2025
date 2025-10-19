@@ -45,7 +45,7 @@ export default function Navigation() {
               className="text-sm text-background/80 hover:text-background transition-colors"
               data-testid="link-training-camp"
             >
-              Training Camp
+              The Training Camp
             </button>
             <button
               onClick={() => scrollToSection("training-phases")}
@@ -115,7 +115,7 @@ export default function Navigation() {
               className="block w-full text-left text-background/80 hover:text-background py-2"
               data-testid="link-mobile-training-camp"
             >
-              Training Camp
+              The Training Camp
             </button>
             <button
               onClick={() => scrollToSection("training-phases")}
