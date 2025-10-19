@@ -20,10 +20,14 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="relative h-[90vh] min-h-[550px] sm:min-h-[600px] flex items-start sm:items-center justify-center overflow-hidden">
-      <div
-        className="absolute inset-0 bg-cover bg-[65%_center] sm:bg-center"
-        style={{ backgroundImage: `url(${heroImage})` }}
+    <section className="relative h-[90vh] min-h-[550px] sm:min-h-[600px] flex items-start sm:items-center justify-center overflow-hidden bg-neutral-800">
+      <img
+        src={heroImage}
+        alt="UBX Training"
+        className="absolute inset-0 w-full h-full object-cover object-[65%_center] sm:object-center"
+        {...({ fetchpriority: "high" } as React.ImgHTMLAttributes<HTMLImageElement>)}
+        loading="eager"
+        decoding="async"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/50 to-foreground/30" />
 
