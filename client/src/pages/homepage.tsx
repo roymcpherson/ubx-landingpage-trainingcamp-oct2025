@@ -11,7 +11,7 @@ export default function Homepage() {
           <img 
             src={ubxLogo} 
             alt="UBX Training Logo" 
-            className="w-full max-w-md mx-auto mb-2"
+            className="w-full max-w-lg mx-auto mb-2"
           />
           <h1 
             className="text-4xl md:text-5xl font-display font-black mb-4"
