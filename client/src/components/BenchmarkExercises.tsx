@@ -27,7 +27,7 @@ export default function BenchmarkExercises() {
       details: "10 Depth Squats, 10 Hand Release Push Ups, 10 Atomic Sit Ups",
       image: medBallImage,
       color: "bg-green-accent",
-      objectPosition: "center 30%",
+      objectPosition: "center 70%",
     },
     {
       icon: Timer,
