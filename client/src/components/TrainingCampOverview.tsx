@@ -53,7 +53,7 @@ export default function TrainingCampOverview() {
             </div>
 
             <div className="mt-12 p-6 bg-primary/5 rounded-lg border-l-4 border-primary">
-              <p className="text-sm font-semibold text-center text-muted-foreground mb-2">
+              <p className="text-2xl font-black text-center mb-2">
                 // RETHINK IMPOSSIBLE
               </p>
               <p className="text-lg font-bold text-center">
