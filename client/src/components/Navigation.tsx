@@ -55,18 +55,18 @@ export default function Navigation() {
               The Science
             </button>
             <button
-              onClick={() => scrollToSection("prize")}
-              className="text-sm text-background/80 hover:text-background transition-colors"
-              data-testid="link-prize"
-            >
-              The Prize
-            </button>
-            <button
               onClick={() => scrollToSection("pricing")}
               className="text-sm text-background/80 hover:text-background transition-colors"
               data-testid="link-pricing"
             >
               The Deal
+            </button>
+            <button
+              onClick={() => scrollToSection("prize")}
+              className="text-sm text-background/80 hover:text-background transition-colors"
+              data-testid="link-prize"
+            >
+              The Prize
             </button>
             <button
               onClick={() => scrollToSection("testimonials")}
@@ -125,18 +125,18 @@ export default function Navigation() {
               The Science
             </button>
             <button
-              onClick={() => scrollToSection("prize")}
-              className="block w-full text-left text-background/80 hover:text-background py-2"
-              data-testid="link-mobile-prize"
-            >
-              The Prize
-            </button>
-            <button
               onClick={() => scrollToSection("pricing")}
               className="block w-full text-left text-background/80 hover:text-background py-2"
               data-testid="link-mobile-pricing"
             >
               The Deal
+            </button>
+            <button
+              onClick={() => scrollToSection("prize")}
+              className="block w-full text-left text-background/80 hover:text-background py-2"
+              data-testid="link-mobile-prize"
+            >
+              The Prize
             </button>
             <button
               onClick={() => scrollToSection("testimonials")}
