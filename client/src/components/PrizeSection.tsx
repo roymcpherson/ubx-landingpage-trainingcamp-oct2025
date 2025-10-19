@@ -16,7 +16,7 @@ export default function PrizeSection() {
   ];
 
   return (
-    <section className="py-12 sm:py-16 lg:py-20 bg-muted/30">
+    <section id="prize" className="py-12 sm:py-16 lg:py-20 bg-muted/30 scroll-mt-0">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-8 sm:mb-10 lg:mb-12">
           <Badge className="mb-3 sm:mb-4 bg-primary text-primary-foreground px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm">

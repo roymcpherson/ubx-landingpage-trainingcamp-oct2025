@@ -48,6 +48,20 @@ export default function Navigation() {
               Training Camp
             </button>
             <button
+              onClick={() => scrollToSection("training-phases")}
+              className="text-sm text-background/80 hover:text-background transition-colors"
+              data-testid="link-training-phases"
+            >
+              The Science
+            </button>
+            <button
+              onClick={() => scrollToSection("prize")}
+              className="text-sm text-background/80 hover:text-background transition-colors"
+              data-testid="link-prize"
+            >
+              The Prize
+            </button>
+            <button
               onClick={() => scrollToSection("pricing")}
               className="text-sm text-background/80 hover:text-background transition-colors"
               data-testid="link-pricing"
@@ -60,6 +74,13 @@ export default function Navigation() {
               data-testid="link-testimonials"
             >
               Success Stories
+            </button>
+            <button
+              onClick={() => scrollToSection("location")}
+              className="text-sm text-background/80 hover:text-background transition-colors"
+              data-testid="link-location"
+            >
+              Contact Us
             </button>
             <Button
               onClick={() => scrollToSection("book-trial")}
@@ -97,6 +118,20 @@ export default function Navigation() {
               Training Camp
             </button>
             <button
+              onClick={() => scrollToSection("training-phases")}
+              className="block w-full text-left text-background/80 hover:text-background py-2"
+              data-testid="link-mobile-training-phases"
+            >
+              The Science
+            </button>
+            <button
+              onClick={() => scrollToSection("prize")}
+              className="block w-full text-left text-background/80 hover:text-background py-2"
+              data-testid="link-mobile-prize"
+            >
+              The Prize
+            </button>
+            <button
               onClick={() => scrollToSection("pricing")}
               className="block w-full text-left text-background/80 hover:text-background py-2"
               data-testid="link-mobile-pricing"
@@ -109,6 +144,13 @@ export default function Navigation() {
               data-testid="link-mobile-testimonials"
             >
               Success Stories
+            </button>
+            <button
+              onClick={() => scrollToSection("location")}
+              className="block w-full text-left text-background/80 hover:text-background py-2"
+              data-testid="link-mobile-location"
+            >
+              Contact Us
             </button>
             <Button
               onClick={() => scrollToSection("book-trial")}

@@ -27,7 +27,7 @@ export default function TrainingPhases() {
   ];
 
   return (
-    <section className="py-12 sm:py-16 lg:py-20 bg-muted/30 relative overflow-hidden">
+    <section id="training-phases" className="py-12 sm:py-16 lg:py-20 bg-muted/30 relative overflow-hidden scroll-mt-0">
       <div className="absolute top-20 left-0 opacity-5">
         <img src={chevronIcon} alt="" className="w-32 h-32" />
       </div>
