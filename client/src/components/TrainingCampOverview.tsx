@@ -52,13 +52,15 @@ export default function TrainingCampOverview() {
               ))}
             </div>
 
-            <div className="mt-auto pt-12 p-6 bg-primary/5 rounded-lg border-l-4 border-primary">
-              <p className="text-2xl font-black text-center mb-2">
-                // RETHINK IMPOSSIBLE
-              </p>
-              <p className="text-lg font-bold text-center">
-                Achieve Results You Never Thought Possible!
-              </p>
+            <div className="mt-auto pt-12">
+              <div className="max-w-lg mx-auto p-6 bg-primary/5 rounded-lg border-l-4 border-primary">
+                <p className="text-2xl font-black text-center mb-2">
+                  // RETHINK IMPOSSIBLE
+                </p>
+                <p className="text-lg font-bold text-center">
+                  Achieve Results You Never Thought Possible!
+                </p>
+              </div>
             </div>
           </Card>
 
