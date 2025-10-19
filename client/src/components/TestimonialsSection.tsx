@@ -98,62 +98,55 @@ export default function TestimonialsSection() {
           />
         </div>
 
-        <div className="relative">
-          <div className="overflow-x-auto pb-4 -mx-4 px-4 sm:-mx-6 sm:px-6">
-            <div className="flex gap-4 sm:gap-6 min-w-max">
-              {testimonials.map((testimonial, index) => {
-                const isExpanded = expandedCards.has(index);
-                const isLongReview = testimonial.text.length > 150;
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+          {testimonials.map((testimonial, index) => {
+            const isExpanded = expandedCards.has(index);
+            const isLongReview = testimonial.text.length > 150;
+            
+            return (
+              <Card
+                key={index}
+                className="p-5 border-card-border hover:shadow-lg transition-all"
+                data-testid={`testimonial-${index}`}
+              >
+                <div className="flex items-center justify-between mb-3">
+                  <div className="flex gap-1">
+                    {[...Array(testimonial.rating)].map((_, i) => (
+                      <Star key={i} className="h-3.5 w-3.5 fill-green-accent text-green-accent" />
+                    ))}
+                  </div>
+                  <span className="text-xs text-muted-foreground">{testimonial.date}</span>
+                </div>
                 
-                return (
-                  <Card
-                    key={index}
-                    className="p-5 border-card-border hover:shadow-lg transition-all w-80 sm:w-96 flex-shrink-0"
-                    data-testid={`testimonial-${index}`}
-                  >
-                    <div className="flex items-center justify-between mb-3">
-                      <div className="flex gap-1">
-                        {[...Array(testimonial.rating)].map((_, i) => (
-                          <Star key={i} className="h-3.5 w-3.5 fill-green-accent text-green-accent" />
-                        ))}
-                      </div>
-                      <span className="text-xs text-muted-foreground">{testimonial.date}</span>
-                    </div>
-                    
-                    <div className="mb-3">
-                      <p className={`text-muted-foreground leading-relaxed text-sm ${!isExpanded && isLongReview ? 'line-clamp-3' : ''}`}>
-                        "{testimonial.text}"
-                      </p>
-                    </div>
+                <div className="mb-3">
+                  <p className={`text-muted-foreground leading-relaxed text-sm ${!isExpanded && isLongReview ? 'line-clamp-3' : ''}`}>
+                    "{testimonial.text}"
+                  </p>
+                </div>
 
-                    {isLongReview && (
-                      <button
-                        onClick={() => toggleExpanded(index)}
-                        className="flex items-center gap-1 text-xs text-green-accent hover:text-green-accent/80 font-semibold mb-3 transition-colors"
-                        data-testid={`button-expand-${index}`}
-                      >
-                        {isExpanded ? (
-                          <>
-                            Show less <ChevronUp className="h-3 w-3" />
-                          </>
-                        ) : (
-                          <>
-                            Read more <ChevronDown className="h-3 w-3" />
-                          </>
-                        )}
-                      </button>
+                {isLongReview && (
+                  <button
+                    onClick={() => toggleExpanded(index)}
+                    className="flex items-center gap-1 text-xs text-green-accent hover:text-green-accent/80 font-semibold mb-3 transition-colors"
+                    data-testid={`button-expand-${index}`}
+                  >
+                    {isExpanded ? (
+                      <>
+                        Show less <ChevronUp className="h-3 w-3" />
+                      </>
+                    ) : (
+                      <>
+                        Read more <ChevronDown className="h-3 w-3" />
+                      </>
                     )}
-                    
-                    <p className="font-bold text-sm">{testimonial.name}</p>
-                    <p className="text-xs text-muted-foreground">Google Review</p>
-                  </Card>
-                );
-              })}
-            </div>
-          </div>
-          <div className="text-center mt-4 text-sm text-muted-foreground">
-            ← Scroll to see more reviews →
-          </div>
+                  </button>
+                )}
+                
+                <p className="font-bold text-sm">{testimonial.name}</p>
+                <p className="text-xs text-muted-foreground">Google Review</p>
+              </Card>
+            );
+          })}
         </div>
 
         <Card className="mt-12 p-8 bg-primary/5 border-l-4 border-primary max-w-3xl mx-auto">
