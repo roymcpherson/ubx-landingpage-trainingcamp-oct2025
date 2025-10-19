@@ -43,7 +43,7 @@ export default function CTASection({
           data-testid="button-lets-get-started-cta"
         >
           <img src={chevronIcon} alt="" className="h-5 w-5 rotate-90" />
-          LET'S GET STARTED
+          JOIN NOW
         </Button>
       </div>
     </div>
