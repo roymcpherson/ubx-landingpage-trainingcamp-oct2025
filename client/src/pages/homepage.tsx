@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import ubxLogo from '@assets/ubx_logo_vert_white_png_1760757403616.png';
+import ubxLogo from '@assets/ubx_logo_vert_black_png_1760907599758.png';
 
 export default function Homepage() {
   return (
@@ -11,7 +11,7 @@ export default function Homepage() {
           <img 
             src={ubxLogo} 
             alt="UBX Training Logo" 
-            className="h-24 mx-auto mb-6"
+            className="h-40 mx-auto mb-6"
           />
           <h1 
             className="text-4xl md:text-5xl font-display font-black mb-4"
