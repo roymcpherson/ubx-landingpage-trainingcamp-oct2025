@@ -77,7 +77,7 @@ export default function PricingSection() {
             data-testid="button-join-now-pricing"
           >
             <img src={chevronIcon} alt="" className="h-5 w-5 rotate-90" />
-            JOIN NOW
+            IT STARTS NOW
           </Button>
 
           <div className="mt-6 pt-6 border-t border-border space-y-2 text-sm text-muted-foreground">
