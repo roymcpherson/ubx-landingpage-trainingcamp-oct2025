@@ -35,7 +35,7 @@ export default function HeroSection() {
         <img
           src={heroTitle}
           alt="Training UBX Camp"
-          className="w-full max-w-md sm:max-w-lg mx-auto mb-4 sm:mb-6 px-4"
+          className="w-full max-w-md sm:max-w-lg mx-auto mt-6 sm:mt-8 mb-4 sm:mb-6 px-4"
           data-testid="img-hero-title"
         />
 
