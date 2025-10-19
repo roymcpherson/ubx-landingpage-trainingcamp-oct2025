@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Calendar } from "lucide-react";
 import heroImage from '@assets/image_1760763852375.png';
-import heroTitle from '@assets/ChatGPT Image Oct 19, 2025, 02_54_30 PM_1760849690258.png';
+import heroTitle from '@assets/ChatGPT Image Oct 18, 2025, 05_59_23 PM_1760774383375.png';
 import chevronIcon from '@assets/ubx_white_chevron_1760847193190.png';
 
 export default function HeroSection() {
