@@ -22,9 +22,9 @@ export default function UBXBooking() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-8 sm:mb-10 lg:mb-12">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2 flex items-center justify-center gap-2 sm:gap-3">
-            <img src={tripleChevronIcon} alt="" className="h-6 w-4 sm:h-8 sm:w-6 lg:h-10 lg:w-8 rotate-[270deg]" />
+            <img src={tripleChevronIcon} alt="" className="h-6 w-3 sm:h-8 sm:w-5 lg:h-10 lg:w-7 rotate-[270deg]" />
             IT STARTS NOW
-            <img src={tripleChevronIcon} alt="" className="h-6 w-4 sm:h-8 sm:w-6 lg:h-10 lg:w-8" />
+            <img src={tripleChevronIcon} alt="" className="h-6 w-3 sm:h-8 sm:w-5 lg:h-10 lg:w-7" />
           </h2>
           <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto px-4">
             Sign up for the 6 Week Training Camp. Choose your start time and secure your spot.
