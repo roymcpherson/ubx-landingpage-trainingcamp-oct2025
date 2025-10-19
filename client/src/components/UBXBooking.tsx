@@ -200,7 +200,7 @@ export default function UBXBooking() {
               </p>
               <div className="w-full" style={{ minHeight: "700px" }}>
                 <iframe
-                  src="https://calendly.com/ubxsouthbank/new-meeting"
+                  src="https://calendly.com/ubxsouthbank/lets-talk"
                   className="w-full border-0 rounded-md"
                   style={{ height: "700px" }}
                   title="Book Consultation Call"
