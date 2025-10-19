@@ -81,7 +81,7 @@ export default function PricingSection() {
           </Button>
 
           <div className="mt-6 pt-6 border-t border-border space-y-2 text-sm text-muted-foreground">
-            <p>Rolls into $58 per week unlimited membership, billed weekly.</p>
+            <p>After Dec 8th: Optional Unlimited Membership at $58/week</p>
             <p>If you don't wish to continue your membership after the training camp, no worries. Just let us know before Dec 8th and there will be no further charges.</p>
             <p>Extended Access available for $5 per week extra = 4am - 10pm 7 days</p>
             <p className="font-semibold">*Open to anyone who has not been a member in 2025!</p>
