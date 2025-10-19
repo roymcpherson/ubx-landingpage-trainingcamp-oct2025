@@ -1,7 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Timer, Activity, Zap } from "lucide-react";
-import rowImage from '@assets/generated_images/Rowing_benchmark_exercise_c2a95ac2.png';
+import rowImage from '@assets/image_1760848805312.png';
 import medBallImage from '@assets/generated_images/Medicine_ball_benchmark_0f2b2e57.png';
 import skiErgImage from '@assets/generated_images/Ski_erg_benchmark_c9581015.png';
 
