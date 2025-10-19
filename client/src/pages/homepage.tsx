@@ -8,23 +8,21 @@ export default function Homepage() {
     <div className="min-h-screen bg-background flex items-center justify-center p-4">
       <Card className="max-w-2xl w-full p-8 md:p-12 text-center">
         <div className="mb-8">
-          <div className="flex items-center justify-center gap-4 mb-6">
-            <img 
-              src={ubxLogo} 
-              alt="UBX Training Logo" 
-              className="h-32 md:h-40"
-            />
-            <h1 
-              className="text-4xl md:text-6xl font-display font-black"
-              style={{
-                WebkitTextStroke: '2px currentColor',
-                WebkitTextFillColor: 'transparent',
-                color: '#000'
-              }}
-            >
-              SOUTH BRISBANE
-            </h1>
-          </div>
+          <img 
+            src={ubxLogo} 
+            alt="UBX Training Logo" 
+            className="w-full max-w-md mx-auto mb-6"
+          />
+          <h1 
+            className="text-4xl md:text-5xl font-display font-black mb-4"
+            style={{
+              WebkitTextStroke: '2px currentColor',
+              WebkitTextFillColor: 'transparent',
+              color: '#000'
+            }}
+          >
+            SOUTH BRISBANE
+          </h1>
           <p className="text-lg text-muted-foreground">
             World-class boxing and strength training
           </p>
