@@ -12,6 +12,8 @@ This is a marketing landing page for UBX South Brisbane's 6 Week Training Camp f
 - Removed arrow icons from CTA buttons for cleaner design
 - Updated hero section with custom "TRAINING UBX CAMP" image title and glowing effect
 - Updated pricing and stats messaging to reflect $299 pricing structure
+- Added Brad Harrington Training Cycle video (YouTube ID: I1h1NW7zU60) to Training Phases section
+- Simplified Fight Night section by removing celebration image and three stat cards
 
 ## User Preferences
 
@@ -82,7 +84,9 @@ Preferred communication style: Simple, everyday language.
 
 **Calendly Integration**: Fully integrated live booking widget in `CalendlyBooking.tsx`. Widget loads asynchronously via external script (https://assets.calendly.com/assets/external/widget.js) and connects to UBX Southbank Calendly account (https://calendly.com/ubxsouthbank/new-meeting). Configured with brand green accent color (#6fcc40) and responsive design (320px minimum width, 700px height). Includes fallback contact information (phone: +61 450 092 135, email: southbank@ubxtraining.com.au).
 
-**YouTube Embed**: Video section embeds YouTube video (ID: 39Itz0BQ9OI) showcasing UBX workouts.
+**YouTube Embeds**: 
+- Main video section embeds YouTube video (ID: 39Itz0BQ9OI) showcasing UBX workouts
+- Training Phases section embeds Brad Harrington video (ID: I1h1NW7zU60) explaining the UBX Training Cycle methodology with responsive 16:9 aspect ratio wrapper
 
 **Google Maps**: Location section includes link to Google Maps for gym address (38 Hope St, South Brisbane QLD 4101, Australia).
 
