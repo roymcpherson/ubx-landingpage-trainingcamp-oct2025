@@ -1,11 +1,11 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Check, Star } from "lucide-react";
+import { Check, Star, ArrowRight } from "lucide-react";
+import chevronIcon from '@assets/ubx_white_chevron_1760847193190.png';
 
 export default function PricingSection() {
   const benefits = [
     "Just $299 upfront for the 6 week Challenge",
-    "TRAIN FREE until camp starts on 27th October",
     "2 x FREE body composition scans (valued at $50)",
     "50% off Gloves & Wraps",
     "50% off MyZone Heart Rate Monitor",
@@ -50,7 +50,7 @@ export default function PricingSection() {
             </p>
             <div className="mt-4 p-4 bg-green-accent/10 rounded-lg inline-block border-l-4 border-green-accent">
               <p className="text-lg font-bold text-green-accent">
-                Train For Free until the 27th of October!
+                All-Inclusive 6 Week Program!
               </p>
             </div>
           </div>
@@ -73,10 +73,12 @@ export default function PricingSection() {
           <Button
             size="lg"
             onClick={scrollToBooking}
-            className="w-full bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 text-lg py-6 font-bold border-0"
-            data-testid="button-get-started"
+            className="w-full bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 text-lg py-6 font-bold border-0 flex items-center justify-center gap-2"
+            data-testid="button-join-now-pricing"
           >
-            Get Started Today
+            <img src={chevronIcon} alt="" className="h-5 w-5" />
+            JOIN NOW
+            <ArrowRight className="ml-1 h-5 w-5" />
           </Button>
 
           <div className="mt-6 pt-6 border-t border-border space-y-2 text-sm text-muted-foreground">

@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Calendar } from "lucide-react";
 import heroImage from '@assets/image_1760763852375.png';
 import heroTitle from '@assets/ChatGPT Image Oct 18, 2025, 05_59_23 PM_1760774383375.png';
+import chevronIcon from '@assets/ubx_white_chevron_1760847193190.png';
 
 export default function HeroSection() {
   const scrollToBooking = () => {
@@ -51,11 +52,12 @@ export default function HeroSection() {
         <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 justify-center items-center px-4">
           <Button
             onClick={scrollToBooking}
-            className="w-full sm:w-auto bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 px-5 sm:px-7 py-3 sm:py-4 text-sm sm:text-base font-bold group border-0"
-            data-testid="button-book-trial-hero"
+            className="w-full sm:w-auto bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 px-5 sm:px-7 py-3 sm:py-4 text-sm sm:text-base font-bold group border-0 flex items-center justify-center gap-2"
+            data-testid="button-join-now-hero"
           >
-            Book Your Free Trial
-            <ArrowRight className="ml-2 h-3 w-3 sm:h-4 sm:w-4 group-hover:translate-x-1 transition-transform" />
+            <img src={chevronIcon} alt="" className="h-3 w-3 sm:h-4 sm:w-4" />
+            JOIN NOW
+            <ArrowRight className="ml-1 h-3 w-3 sm:h-4 sm:w-4 group-hover:translate-x-1 transition-transform" />
           </Button>
 
           <Button
@@ -74,8 +76,8 @@ export default function HeroSection() {
             <div className="text-[10px] xs:text-xs sm:text-sm text-background/80 mt-0.5">6 Week Challenge</div>
           </div>
           <div>
-            <div className="text-xl xs:text-2xl sm:text-3xl font-display font-black text-green-accent">FREE</div>
-            <div className="text-[10px] xs:text-xs sm:text-sm text-background/80 mt-0.5">Train Until Oct 27</div>
+            <div className="text-xl xs:text-2xl sm:text-3xl font-display font-black text-green-accent">$299</div>
+            <div className="text-[10px] xs:text-xs sm:text-sm text-background/80 mt-0.5">All Inclusive</div>
           </div>
           <div>
             <div className="text-xl xs:text-2xl sm:text-3xl font-display font-black text-background">$4K+</div>

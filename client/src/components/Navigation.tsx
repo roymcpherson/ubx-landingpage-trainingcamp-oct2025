@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Menu } from "lucide-react";
 import { useState } from "react";
 import ubxLogo from '@assets/ubx_logo_vert_white_png_1760757403616.png';
+import chevronIcon from '@assets/ubx_white_chevron_1760847193190.png';
 
 export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -62,10 +63,11 @@ export default function Navigation() {
             </button>
             <Button
               onClick={() => scrollToSection("book-trial")}
-              className="bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 border-0"
-              data-testid="button-book-trial-nav"
+              className="bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 border-0 flex items-center gap-1.5"
+              data-testid="button-join-now-nav"
             >
-              Book Free Trial
+              <img src={chevronIcon} alt="" className="h-3.5 w-3.5" />
+              JOIN NOW
             </Button>
           </div>
 
@@ -110,10 +112,11 @@ export default function Navigation() {
             </button>
             <Button
               onClick={() => scrollToSection("book-trial")}
-              className="w-full bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 border-0"
-              data-testid="button-book-trial-mobile"
+              className="w-full bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 border-0 flex items-center justify-center gap-2"
+              data-testid="button-join-now-mobile"
             >
-              Book Free Trial
+              <img src={chevronIcon} alt="" className="h-3.5 w-3.5" />
+              JOIN NOW
             </Button>
           </div>
         )}

@@ -102,8 +102,8 @@ export default function WhatIsUBX() {
         </Card>
 
         <CTASection 
-          title="Experience UBX For Yourself"
-          subtitle="Book a free trial and discover why boxing training works for everyone."
+          title="Ready to Transform Your Fitness?"
+          subtitle="Join the 6 Week Training Camp and discover why boxing training works for everyone."
         />
       </div>
     </section>

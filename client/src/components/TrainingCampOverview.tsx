@@ -84,7 +84,7 @@ export default function TrainingCampOverview() {
         <CTASection 
           variant="dark"
           title="All This For Just $299"
-          subtitle="Start training FREE today and join the challenge when it kicks off October 27th."
+          subtitle="Secure your spot today and join the challenge when it kicks off October 27th."
         />
       </div>
     </section>

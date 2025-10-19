@@ -54,9 +54,9 @@ export default function Footer() {
                 <button
                   onClick={() => document.getElementById('book-trial')?.scrollIntoView({ behavior: 'smooth' })}
                   className="text-background/70 hover:text-background transition-colors"
-                  data-testid="footer-link-book-trial"
+                  data-testid="footer-link-join-now"
                 >
-                  Book Free Trial
+                  Join Now
                 </button>
               </li>
             </ul>

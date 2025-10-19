@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
+import chevronIcon from '@assets/ubx_white_chevron_1760847193190.png';
 
 interface CTASectionProps {
   variant?: "default" | "light" | "dark";
@@ -10,7 +11,7 @@ interface CTASectionProps {
 export default function CTASection({ 
   variant = "default",
   title = "Ready to Transform Your Fitness?",
-  subtitle = "Join the 6 Week Training Camp starting October 27th and get a FREE trial until then."
+  subtitle = "Join the 6 Week Training Camp starting October 27th. Book now to secure your spot."
 }: CTASectionProps) {
   const scrollToBooking = () => {
     const element = document.getElementById("book-trial");
@@ -39,11 +40,12 @@ export default function CTASection({
         <Button
           size="lg"
           onClick={scrollToBooking}
-          className="bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 px-8 py-6 text-lg font-bold group border-0"
-          data-testid="button-book-trial-cta"
+          className="bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 px-8 py-6 text-lg font-bold group border-0 flex items-center justify-center gap-2"
+          data-testid="button-lets-get-started-cta"
         >
-          Book Your Free Trial
-          <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+          <img src={chevronIcon} alt="" className="h-5 w-5" />
+          LET'S GET STARTED
+          <ArrowRight className="ml-1 h-5 w-5 group-hover:translate-x-1 transition-transform" />
         </Button>
       </div>
     </div>
