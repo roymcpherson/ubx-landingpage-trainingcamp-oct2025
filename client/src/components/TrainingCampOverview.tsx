@@ -4,7 +4,7 @@ import CTASection from "@/components/CTASection";
 
 export default function TrainingCampOverview() {
   const inclusions = [
-    "Unlimited access to our World Class Workouts",
+    "Unlimited Coach-led training",
     "Fitness benchmarks to track progress",
     "Body composition analysis (2 scans)",
     "Coach support and guidance",
