@@ -35,11 +35,11 @@ export default function HeroSection() {
         <img
           src={heroTitle}
           alt="Training UBX Camp"
-          className="w-full max-w-md sm:max-w-lg mx-auto mt-6 sm:mt-8 mb-4 sm:mb-6 px-4"
+          className="w-full max-w-md sm:max-w-lg mx-auto mt-8 sm:mt-12 mb-4 sm:mb-6 px-4"
           data-testid="img-hero-title"
         />
 
-        <div className="inline-flex items-center gap-2 bg-background/10 text-background px-3 py-1.5 rounded-full mb-2 text-xs font-semibold border border-background/20 backdrop-blur-sm">
+        <div className="inline-flex items-center gap-2 bg-background/10 text-background px-3 py-1.5 rounded-full mb-2 text-xs font-semibold border border-background/20 backdrop-blur-sm -mt-2 sm:-mt-4">
           <Calendar className="h-3 w-3" />
           <span className="hidden xs:inline">Starting October 27th, 2025</span>
           <span className="xs:hidden">Oct 27, 2025</span>
