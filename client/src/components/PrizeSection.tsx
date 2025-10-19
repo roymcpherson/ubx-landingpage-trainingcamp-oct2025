@@ -16,21 +16,21 @@ export default function PrizeSection() {
   ];
 
   return (
-    <section className="py-20 bg-muted/30">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-12">
-          <Badge className="mb-4 bg-primary text-primary-foreground px-4 py-2">
+    <section className="py-12 sm:py-16 lg:py-20 bg-muted/30">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="text-center mb-8 sm:mb-10 lg:mb-12">
+          <Badge className="mb-3 sm:mb-4 bg-primary text-primary-foreground px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm">
             THE PRIZE
           </Badge>
-          <h2 className="text-4xl sm:text-5xl font-display font-black mb-4">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black mb-3 sm:mb-4 px-2">
             WIN A BALI BOXING RETREAT
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto px-4">
             Join for your chance to win a 7-day Bali Boxing Retreat Experience in collaboration with Padbros.
           </p>
         </div>
 
-        <div className="mb-12">
+        <div className="mb-8 sm:mb-10 lg:mb-12">
           <img
             src={baliImage}
             alt="Bali Boxing Retreat"
