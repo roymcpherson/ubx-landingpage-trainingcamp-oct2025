@@ -21,7 +21,7 @@ export default function Homepage() {
               color: '#000'
             }}
           >
-            UBX TRAINING SOUTH BRISBANE
+            SOUTH BRISBANE
           </h1>
           <p className="text-lg text-muted-foreground">
             World-class boxing and strength training
