@@ -88,6 +88,28 @@ export default function TrainingPhases() {
             </Card>
           ))}
         </div>
+
+        <div className="mt-12 sm:mt-16 lg:mt-20">
+          <div className="max-w-4xl mx-auto">
+            <div className="text-center mb-6 sm:mb-8">
+              <h3 className="text-2xl sm:text-3xl font-display font-black mb-2">
+                The Science Behind UBX Training
+              </h3>
+              <p className="text-sm sm:text-base text-muted-foreground">
+                Brad Harrington explains the UBX Training Cycle methodology
+              </p>
+            </div>
+            <div className="relative w-full" style={{ paddingBottom: '56.25%' }} data-testid="video-training-cycle">
+              <iframe
+                className="absolute top-0 left-0 w-full h-full rounded-lg shadow-xl"
+                src="https://www.youtube.com/embed/I1h1NW7zU60"
+                title="The UBX Training Cycle with Brad Harrington"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
