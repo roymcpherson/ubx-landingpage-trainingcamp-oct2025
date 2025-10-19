@@ -27,6 +27,7 @@ export default function BenchmarkExercises() {
       details: "10 Depth Squats, 10 Hand Release Push Ups, 10 Atomic Sit Ups",
       image: medBallImage,
       color: "bg-green-accent",
+      objectPosition: "center 30%",
     },
     {
       icon: Timer,
@@ -64,6 +65,7 @@ export default function BenchmarkExercises() {
                   src={benchmark.image}
                   alt={benchmark.title}
                   className="w-full h-full object-cover"
+                  style={benchmark.objectPosition ? { objectPosition: benchmark.objectPosition } : undefined}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 to-transparent" />
                 <div className="absolute bottom-4 left-4 right-4">
