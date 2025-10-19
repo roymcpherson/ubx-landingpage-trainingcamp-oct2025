@@ -16,7 +16,7 @@ export default function UBXBooking() {
   const [showQuestionsModal, setShowQuestionsModal] = useState(false);
 
   return (
-    <section id="book-trial" className="py-12 sm:py-16 lg:py-20 bg-background scroll-mt-32">
+    <section id="book-trial" className="py-12 sm:py-16 lg:py-20 bg-background scroll-mt-16">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-8 sm:mb-10 lg:mb-12">
           <div className="inline-flex items-center gap-2 bg-green-accent text-green-accent-foreground px-3 sm:px-4 py-1.5 sm:py-2 rounded-full mb-3 sm:mb-4">
