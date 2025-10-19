@@ -1,9 +1,22 @@
+import { useState } from "react";
 import { Card } from "@/components/ui/card";
-import { Star } from "lucide-react";
+import { Star, ChevronDown, ChevronUp } from "lucide-react";
 import CTASection from "@/components/CTASection";
 import communityImage from '@assets/image_1760760425811.png';
 
 export default function TestimonialsSection() {
+  const [expandedCards, setExpandedCards] = useState<Set<number>>(new Set());
+
+  const toggleExpanded = (index: number) => {
+    const newExpanded = new Set(expandedCards);
+    if (newExpanded.has(index)) {
+      newExpanded.delete(index);
+    } else {
+      newExpanded.add(index);
+    }
+    setExpandedCards(newExpanded);
+  };
+
   const testimonials = [
     {
       name: "Akihisa T.",
@@ -88,27 +101,54 @@ export default function TestimonialsSection() {
         <div className="relative">
           <div className="overflow-x-auto pb-4 -mx-4 px-4 sm:-mx-6 sm:px-6">
             <div className="flex gap-4 sm:gap-6 min-w-max">
-              {testimonials.map((testimonial, index) => (
-                <Card
-                  key={index}
-                  className="p-6 border-card-border hover:shadow-lg transition-shadow w-80 sm:w-96 flex-shrink-0"
-                  data-testid={`testimonial-${index}`}
-                >
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="flex gap-1">
-                      {[...Array(testimonial.rating)].map((_, i) => (
-                        <Star key={i} className="h-4 w-4 fill-green-accent text-green-accent" />
-                      ))}
+              {testimonials.map((testimonial, index) => {
+                const isExpanded = expandedCards.has(index);
+                const isLongReview = testimonial.text.length > 150;
+                
+                return (
+                  <Card
+                    key={index}
+                    className="p-5 border-card-border hover:shadow-lg transition-all w-80 sm:w-96 flex-shrink-0"
+                    data-testid={`testimonial-${index}`}
+                  >
+                    <div className="flex items-center justify-between mb-3">
+                      <div className="flex gap-1">
+                        {[...Array(testimonial.rating)].map((_, i) => (
+                          <Star key={i} className="h-3.5 w-3.5 fill-green-accent text-green-accent" />
+                        ))}
+                      </div>
+                      <span className="text-xs text-muted-foreground">{testimonial.date}</span>
                     </div>
-                    <span className="text-xs text-muted-foreground">{testimonial.date}</span>
-                  </div>
-                  <p className="text-muted-foreground mb-4 leading-relaxed text-sm min-h-[120px]">
-                    "{testimonial.text}"
-                  </p>
-                  <p className="font-bold text-sm">{testimonial.name}</p>
-                  <p className="text-xs text-muted-foreground">Google Review</p>
-                </Card>
-              ))}
+                    
+                    <div className="mb-3">
+                      <p className={`text-muted-foreground leading-relaxed text-sm ${!isExpanded && isLongReview ? 'line-clamp-3' : ''}`}>
+                        "{testimonial.text}"
+                      </p>
+                    </div>
+
+                    {isLongReview && (
+                      <button
+                        onClick={() => toggleExpanded(index)}
+                        className="flex items-center gap-1 text-xs text-green-accent hover:text-green-accent/80 font-semibold mb-3 transition-colors"
+                        data-testid={`button-expand-${index}`}
+                      >
+                        {isExpanded ? (
+                          <>
+                            Show less <ChevronUp className="h-3 w-3" />
+                          </>
+                        ) : (
+                          <>
+                            Read more <ChevronDown className="h-3 w-3" />
+                          </>
+                        )}
+                      </button>
+                    )}
+                    
+                    <p className="font-bold text-sm">{testimonial.name}</p>
+                    <p className="text-xs text-muted-foreground">Google Review</p>
+                  </Card>
+                );
+              })}
             </div>
           </div>
           <div className="text-center mt-4 text-sm text-muted-foreground">
