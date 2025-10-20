@@ -7,10 +7,14 @@ import ReactPixel from "react-facebook-pixel";
 
 export default function HeroSection() {
   const scrollToBooking = () => {
-    ReactPixel.track('InitiateCheckout', {
-      content_name: 'Hero CTA Button',
-      content_category: 'Hero Section'
-    });
+    try {
+      ReactPixel.track('InitiateCheckout', {
+        content_name: 'Hero CTA Button',
+        content_category: 'Hero Section'
+      });
+    } catch (error) {
+      console.error('Pixel tracking error:', error);
+    }
     const element = document.getElementById("book-trial");
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });

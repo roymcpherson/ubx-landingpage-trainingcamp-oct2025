@@ -19,12 +19,16 @@ export default function PricingSection() {
   ];
 
   const scrollToBooking = () => {
-    ReactPixel.track('InitiateCheckout', {
-      content_name: 'Pricing Section CTA',
-      content_category: 'Pricing',
-      value: 299,
-      currency: 'AUD'
-    });
+    try {
+      ReactPixel.track('InitiateCheckout', {
+        content_name: 'Pricing Section CTA',
+        content_category: 'Pricing',
+        value: 299,
+        currency: 'AUD'
+      });
+    } catch (error) {
+      console.error('Pixel tracking error:', error);
+    }
     const element = document.getElementById("book-trial");
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });

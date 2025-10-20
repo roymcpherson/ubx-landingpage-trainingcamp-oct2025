@@ -19,8 +19,12 @@ function RouteTracker() {
   const [location] = useLocation();
   
   useEffect(() => {
-    if (window.fbq) {
-      ReactPixel.pageView();
+    try {
+      if (window.fbq) {
+        ReactPixel.pageView();
+      }
+    } catch (error) {
+      console.error('Meta Pixel pageView failed:', error);
     }
   }, [location]);
   
@@ -40,16 +44,20 @@ function Router() {
 
 function App() {
   useEffect(() => {
-    const pixelId = import.meta.env.VITE_META_PIXEL_ID;
-    
-    if (pixelId) {
-      const options = {
-        autoConfig: true,
-        debug: false,
-      };
+    try {
+      const pixelId = import.meta.env.VITE_META_PIXEL_ID;
       
-      ReactPixel.init(pixelId, undefined, options);
-      ReactPixel.pageView();
+      if (pixelId) {
+        const options = {
+          autoConfig: true,
+          debug: false,
+        };
+        
+        ReactPixel.init(pixelId, undefined, options);
+        ReactPixel.pageView();
+      }
+    } catch (error) {
+      console.error('Meta Pixel initialization failed:', error);
     }
   }, []);
 

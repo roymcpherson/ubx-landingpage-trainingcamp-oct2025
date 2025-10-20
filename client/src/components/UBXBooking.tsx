@@ -19,18 +19,26 @@ export default function UBXBooking() {
   const [showQuestionsModal, setShowQuestionsModal] = useState(false);
 
   const handleJustSignedUp = () => {
-    ReactPixel.track('CompleteRegistration', {
-      content_name: 'Training Camp Signup',
-      value: 299,
-      currency: 'AUD'
-    });
+    try {
+      ReactPixel.track('CompleteRegistration', {
+        content_name: 'Training Camp Signup',
+        value: 299,
+        currency: 'AUD'
+      });
+    } catch (error) {
+      console.error('Pixel tracking error:', error);
+    }
     setShowWelcomeModal(true);
   };
 
   const handleHaveQuestions = () => {
-    ReactPixel.track('Contact', {
-      content_name: 'Questions Button'
-    });
+    try {
+      ReactPixel.track('Contact', {
+        content_name: 'Questions Button'
+      });
+    } catch (error) {
+      console.error('Pixel tracking error:', error);
+    }
     setShowQuestionsModal(true);
   };
 

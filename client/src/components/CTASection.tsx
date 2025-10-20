@@ -14,10 +14,14 @@ export default function CTASection({
   subtitle = "Join the 6 Week Training Camp starting October 27th. Book now to secure your spot."
 }: CTASectionProps) {
   const scrollToBooking = () => {
-    ReactPixel.track('InitiateCheckout', {
-      content_name: 'CTA Button Click',
-      content_category: 'Landing Page CTA'
-    });
+    try {
+      ReactPixel.track('InitiateCheckout', {
+        content_name: 'CTA Button Click',
+        content_category: 'Landing Page CTA'
+      });
+    } catch (error) {
+      console.error('Pixel tracking error:', error);
+    }
     const element = document.getElementById("book-trial");
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });
