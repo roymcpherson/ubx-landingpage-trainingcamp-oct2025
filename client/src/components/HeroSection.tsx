@@ -31,25 +31,25 @@ export default function HeroSection() {
       />
       <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/50 to-foreground/30" />
 
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center text-background pt-8 sm:pt-0 pb-4">
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center text-background pt-4 sm:pt-0 pb-8 sm:pb-12">
         <img
           src={heroTitle}
           alt="Training UBX Camp"
-          className="w-full max-w-md sm:max-w-lg mx-auto mt-16 mb-4 sm:mb-6 px-4"
+          className="w-full max-w-md sm:max-w-lg mx-auto mt-8 sm:mt-12 mb-3 sm:mb-4 px-4"
           data-testid="img-hero-title"
         />
 
-        <div className="inline-flex items-center gap-2 bg-background/10 text-background px-3 py-1.5 rounded-full mb-1 text-xs font-semibold border border-background/20 backdrop-blur-sm -mt-4 sm:-mt-6">
+        <div className="inline-flex items-center gap-2 bg-background/10 text-background px-3 py-1.5 rounded-full mb-1 text-xs font-semibold border border-background/20 backdrop-blur-sm -mt-2 sm:-mt-3">
           <Calendar className="h-3 w-3" />
           <span className="hidden xs:inline">Starting October 27th, 2025</span>
           <span className="xs:hidden">Oct 27, 2025</span>
         </div>
 
-        <p className="text-sm xs:text-base sm:text-lg font-bold mb-1 text-background/95">
+        <p className="text-sm xs:text-base sm:text-lg font-bold mb-0.5 text-background/95">
           // RETHINK IMPOSSIBLE
         </p>
 
-        <p className="text-xs xs:text-sm sm:text-base mb-3 max-w-2xl mx-auto text-background/90 leading-relaxed px-2">
+        <p className="text-xs xs:text-sm sm:text-base mb-2 sm:mb-3 max-w-2xl mx-auto text-background/90 leading-relaxed px-2">
           Transform your fitness with a coach-led, community-powered challenge combining boxing, strength training, and nutrition guidance.
         </p>
 
@@ -73,7 +73,7 @@ export default function HeroSection() {
           </Button>
         </div>
 
-        <div className="mt-3 sm:mt-4 grid grid-cols-3 gap-2 xs:gap-3 sm:gap-4 max-w-xl sm:max-w-2xl mx-auto px-2">
+        <div className="mt-2 sm:mt-3 grid grid-cols-3 gap-2 xs:gap-3 sm:gap-4 max-w-xl sm:max-w-2xl mx-auto px-2">
           <div>
             <div className="text-xl xs:text-2xl sm:text-3xl font-display font-black text-background">$299</div>
             <div className="text-[10px] xs:text-xs sm:text-sm text-background/80 mt-0.5">6 Week Challenge</div>
