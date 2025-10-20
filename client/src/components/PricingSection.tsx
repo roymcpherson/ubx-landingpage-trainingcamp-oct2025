@@ -2,7 +2,6 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Check, Star } from "lucide-react";
 import chevronIcon from '@assets/ubx_white_chevron_1760847193190.png';
-import ReactPixel from "react-facebook-pixel";
 
 export default function PricingSection() {
   const benefits = [
@@ -19,16 +18,6 @@ export default function PricingSection() {
   ];
 
   const scrollToBooking = () => {
-    try {
-      ReactPixel.track('InitiateCheckout', {
-        content_name: 'Pricing Section CTA',
-        content_category: 'Pricing',
-        value: 299,
-        currency: 'AUD'
-      });
-    } catch (error) {
-      console.error('Pixel tracking error:', error);
-    }
     const element = document.getElementById("book-trial");
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });
