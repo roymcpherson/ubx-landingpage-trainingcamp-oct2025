@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import chevronIcon from '@assets/ubx_white_chevron_1760847193190.png';
+import ReactPixel from "react-facebook-pixel";
 
 interface CTASectionProps {
   variant?: "default" | "light" | "dark";
@@ -13,6 +14,10 @@ export default function CTASection({
   subtitle = "Join the 6 Week Training Camp starting October 27th. Book now to secure your spot."
 }: CTASectionProps) {
   const scrollToBooking = () => {
+    ReactPixel.track('InitiateCheckout', {
+      content_name: 'CTA Button Click',
+      content_category: 'Landing Page CTA'
+    });
     const element = document.getElementById("book-trial");
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });

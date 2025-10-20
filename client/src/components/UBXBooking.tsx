@@ -12,10 +12,27 @@ import { CheckCircle2, MessageCircle } from "lucide-react";
 import chevronIcon from '@assets/ubx_white_chevron_1760847193190.png';
 import blackChevronIcon from '@assets/ubx_black_chevron_1760761178070.png';
 import tripleChevronIcon from '@assets/ubx_black_chevron_1760917165925.png';
+import ReactPixel from "react-facebook-pixel";
 
 export default function UBXBooking() {
   const [showWelcomeModal, setShowWelcomeModal] = useState(false);
   const [showQuestionsModal, setShowQuestionsModal] = useState(false);
+
+  const handleJustSignedUp = () => {
+    ReactPixel.track('CompleteRegistration', {
+      content_name: 'Training Camp Signup',
+      value: 299,
+      currency: 'AUD'
+    });
+    setShowWelcomeModal(true);
+  };
+
+  const handleHaveQuestions = () => {
+    ReactPixel.track('Contact', {
+      content_name: 'Questions Button'
+    });
+    setShowQuestionsModal(true);
+  };
 
   return (
     <section id="book-trial" className="py-12 sm:py-16 lg:py-20 bg-background scroll-mt-0">
@@ -64,7 +81,7 @@ export default function UBXBooking() {
         <div className="mt-8 sm:mt-10 grid sm:grid-cols-2 gap-4 sm:gap-6">
           <Button
             size="lg"
-            onClick={() => setShowWelcomeModal(true)}
+            onClick={handleJustSignedUp}
             className="bg-green-accent text-green-accent-foreground hover:bg-green-accent/90 px-6 py-6 text-base sm:text-lg font-bold border-0 h-auto"
             data-testid="button-just-signed-up"
           >
@@ -75,7 +92,7 @@ export default function UBXBooking() {
           <Button
             size="lg"
             variant="outline"
-            onClick={() => setShowQuestionsModal(true)}
+            onClick={handleHaveQuestions}
             className="px-6 py-6 text-base sm:text-lg font-bold border-2 h-auto"
             data-testid="button-have-questions"
           >

@@ -18,6 +18,8 @@ This is a marketing landing page for UBX South Brisbane's 6 Week Training Camp f
 - Added dual-path post-booking flow with two CTA buttons ("Just signed up" and "Have questions")
 - Created welcome modal with Calendly induction booking and Training Camp app download links
 - Created questions modal with Calendly consultation booking for prospects needing more information
+- Integrated Meta Pixel (Facebook Pixel) tracking for conversion tracking and ad optimization
+- Refined booking section mobile responsiveness with improved heading sizing and chevron spacing
 
 ## User Preferences
 
@@ -85,6 +87,15 @@ Preferred communication style: Simple, everyday language.
 ## External Dependencies
 
 ### Third-Party Services
+
+**Meta Pixel (Facebook Pixel)**: Integrated via `react-facebook-pixel` package for conversion tracking and ad campaign optimization. Pixel ID stored in `VITE_META_PIXEL_ID` environment variable. Implementation includes:
+- Global initialization in `App.tsx` with automatic PageView tracking
+- Route-based page view tracking via `RouteTracker` component
+- Event tracking on key conversion actions:
+  - `InitiateCheckout`: Fired when users click CTA buttons (Hero, Pricing, CTA sections)
+  - `CompleteRegistration`: Fired when users click "I just signed up! What's next?" button with value: $299 AUD
+  - `Contact`: Fired when users click "I have questions" button
+- TypeScript window interface declaration for fbq function
 
 **Calendly Integration**: Fully integrated live booking widget in `CalendlyBooking.tsx`. Widget loads asynchronously via external script (https://assets.calendly.com/assets/external/widget.js) and connects to UBX Southbank Calendly account (https://calendly.com/ubxsouthbank/new-meeting). Configured with brand green accent color (#6fcc40) and responsive design (320px minimum width, 700px height). Includes fallback contact information (phone: +61 450 092 135, email: southbank@ubxtraining.com.au).
 
