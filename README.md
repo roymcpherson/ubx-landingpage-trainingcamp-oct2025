@@ -22,7 +22,7 @@ This landing page is designed to convert visitors into paid program sign-ups for
 
 ## Live Demo
 
-Visit the live site: [Your deployed URL here]
+Visit the live site: [https://ubxtrainingsouthbrisbane.com.au/trainingcamp]
 
 ## Features
 
